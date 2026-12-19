@@ -1,0 +1,819 @@
+[
+  {
+    "id": "Q01",
+    "split": "development",
+    "question": "Agent run 开始前，哪个组件检查工作空间和选中的资料？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-agent",
+        "block": "a-entry",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "Context Gate",
+        "明确选定的资料"
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "split": "development",
+    "question": "What does publish return if desired_version and indexed_version differ?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-agent",
+        "block": "a-code",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "desired_version",
+        "indexed_version",
+        "stale_generation"
+      ]
+    ]
+  },
+  {
+    "id": "Q03",
+    "split": "development",
+    "question": "Before publishing an Agent knowledge write or activating its index, what human and index checks must be completed?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-agent",
+        "block": "a-approval",
+        "grade": 2
+      },
+      {
+        "page": "p-options",
+        "block": "b-list-verify",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "reviewer",
+        "inspect the diff"
+      ],
+      [
+        "Verify the candidate generation"
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "split": "development",
+    "question": "How many concurrent tasks does the manual chunk path allow, and what is its timeout?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-options",
+        "block": "b-table",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "manual chunk",
+        "8",
+        "20 seconds"
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "split": "development",
+    "question": "索引候选代次激活后，旧文档代次要怎么处理？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-options",
+        "block": "b-list-clean",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "retire the previous document generation"
+      ]
+    ]
+  },
+  {
+    "id": "Q06",
+    "split": "development",
+    "question": "保存未提交编辑草稿的 Cache 使用哪种本地存储？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-duplicates",
+        "block": "c-draft",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "IndexedDB",
+        "editing session"
+      ]
+    ]
+  },
+  {
+    "id": "Q07",
+    "split": "development",
+    "question": "Which cache is purged when the active generation changes?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-duplicates",
+        "block": "c-retrieval",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "ranked document IDs",
+        "active generation changes"
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "split": "development",
+    "question": "Where do both occurrences of the archive checksum seven squares appear?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-duplicates",
+        "block": "c-repeat-one",
+        "grade": 2
+      },
+      {
+        "page": "p-duplicates",
+        "block": "c-repeat-two",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "orchid-audit-17",
+        "seven squares"
+      ],
+      [
+        "orchid-audit-17",
+        "seven squares"
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "split": "development",
+    "question": "What is the cobalt lantern checkpoint in the operations review?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-agent",
+        "block": "a-long",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "cobalt lantern checkpoint",
+        "超长段落来源"
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "split": "development",
+    "question": "什么机制阻止迟到的 worker 激活已经过时的代次？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-duplicates",
+        "block": "c-fence",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "fencing token",
+        "late worker"
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "split": "development",
+    "question": "How is an interrupted run resumed, and what does Folio do when there are no permitted index documents?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-agent",
+        "block": "a-resume-body",
+        "grade": 2
+      },
+      {
+        "page": "p-options",
+        "block": "b-list-empty",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "last confirmed step",
+        "operation receipt"
+      ],
+      [
+        "empty allowlist returns no results"
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "split": "development",
+    "question": "What timeout and parallelism are listed for the native parser path?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-options",
+        "block": "b-table",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "native parser",
+        "3",
+        "45 seconds"
+      ]
+    ]
+  },
+  {
+    "id": "Q13",
+    "split": "development",
+    "question": "在索引方案对比中，哪里指向执行架构的版本一致性检查？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-options",
+        "block": "b-xref",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "版本一致性检查参见",
+        "Agent 执行架构"
+      ]
+    ]
+  },
+  {
+    "id": "Q14",
+    "split": "development",
+    "question": "What does a worker lease permit, and what does it not authorize?",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "p-duplicates",
+        "block": "c-lease",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "time-limited authority",
+        "does not grant authority"
+      ]
+    ]
+  },
+  {
+    "id": "H01",
+    "split": "development",
+    "question": "合成手册 0015 中，玄武来源解析的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0015",
+        "block": "synth-page-0015-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1455"
+      ]
+    ]
+  },
+  {
+    "id": "H02",
+    "split": "development",
+    "question": "合成手册 0016 中，墨竹任务调度的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0016",
+        "block": "synth-page-0016-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1552"
+      ]
+    ]
+  },
+  {
+    "id": "H03",
+    "split": "holdout",
+    "question": "合成手册 0017 中，云雀索引核验的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0017",
+        "block": "synth-page-0017-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1649"
+      ]
+    ]
+  },
+  {
+    "id": "H04",
+    "split": "holdout",
+    "question": "合成手册 0018 中，海棠检索过滤的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0018",
+        "block": "synth-page-0018-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1746"
+      ]
+    ]
+  },
+  {
+    "id": "H05",
+    "split": "holdout",
+    "question": "合成手册 0019 中，赤狐草稿恢复的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0019",
+        "block": "synth-page-0019-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1843"
+      ]
+    ]
+  },
+  {
+    "id": "H06",
+    "split": "holdout",
+    "question": "合成手册 0020 中，石榴版本归档的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0020",
+        "block": "synth-page-0020-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "1940"
+      ]
+    ]
+  },
+  {
+    "id": "H07",
+    "split": "holdout",
+    "question": "合成手册 0021 中，朱雀权限复查的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0021",
+        "block": "synth-page-0021-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2037"
+      ]
+    ]
+  },
+  {
+    "id": "H08",
+    "split": "holdout",
+    "question": "合成手册 0022 中，野鹤失败重试的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0022",
+        "block": "synth-page-0022-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2134"
+      ]
+    ]
+  },
+  {
+    "id": "H09",
+    "split": "holdout",
+    "question": "合成手册 0023 中，松鼠来源解析的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0023",
+        "block": "synth-page-0023-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2231"
+      ]
+    ]
+  },
+  {
+    "id": "H10",
+    "split": "holdout",
+    "question": "合成手册 0024 中，雨燕任务调度的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0024",
+        "block": "synth-page-0024-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2328"
+      ]
+    ]
+  },
+  {
+    "id": "H11",
+    "split": "holdout",
+    "question": "合成手册 0025 中，山茶索引核验的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0025",
+        "block": "synth-page-0025-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2425"
+      ]
+    ]
+  },
+  {
+    "id": "H12",
+    "split": "holdout",
+    "question": "合成手册 0026 中，银杉检索过滤的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0026",
+        "block": "synth-page-0026-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2522"
+      ]
+    ]
+  },
+  {
+    "id": "H13",
+    "split": "holdout",
+    "question": "合成手册 0027 中，青石草稿恢复的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0027",
+        "block": "synth-page-0027-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2619"
+      ]
+    ]
+  },
+  {
+    "id": "H14",
+    "split": "holdout",
+    "question": "合成手册 0028 中，流萤版本归档的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0028",
+        "block": "synth-page-0028-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2716"
+      ]
+    ]
+  },
+  {
+    "id": "H15",
+    "split": "holdout",
+    "question": "合成手册 0029 中，晨露权限复查的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0029",
+        "block": "synth-page-0029-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2813"
+      ]
+    ]
+  },
+  {
+    "id": "H16",
+    "split": "holdout",
+    "question": "合成手册 0030 中，白鹭失败重试的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0030",
+        "block": "synth-page-0030-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "2910"
+      ]
+    ]
+  },
+  {
+    "id": "H17",
+    "split": "holdout",
+    "question": "合成手册 0031 中，远岚来源解析的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0031",
+        "block": "synth-page-0031-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3007"
+      ]
+    ]
+  },
+  {
+    "id": "H18",
+    "split": "holdout",
+    "question": "合成手册 0032 中，雪松任务调度的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0032",
+        "block": "synth-page-0032-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3104"
+      ]
+    ]
+  },
+  {
+    "id": "H19",
+    "split": "holdout",
+    "question": "合成手册 0033 中，明月索引核验的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0033",
+        "block": "synth-page-0033-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3201"
+      ]
+    ]
+  },
+  {
+    "id": "H20",
+    "split": "holdout",
+    "question": "合成手册 0034 中，松风检索过滤的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0034",
+        "block": "synth-page-0034-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3298"
+      ]
+    ]
+  },
+  {
+    "id": "H21",
+    "split": "holdout",
+    "question": "合成手册 0035 中，紫藤草稿恢复的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0035",
+        "block": "synth-page-0035-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3395"
+      ]
+    ]
+  },
+  {
+    "id": "H22",
+    "split": "holdout",
+    "question": "合成手册 0036 中，星河版本归档的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0036",
+        "block": "synth-page-0036-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3492"
+      ]
+    ]
+  },
+  {
+    "id": "H23",
+    "split": "holdout",
+    "question": "合成手册 0037 中，木槿权限复查的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0037",
+        "block": "synth-page-0037-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3589"
+      ]
+    ]
+  },
+  {
+    "id": "H24",
+    "split": "holdout",
+    "question": "合成手册 0038 中，橡木失败重试的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0038",
+        "block": "synth-page-0038-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3686"
+      ]
+    ]
+  },
+  {
+    "id": "H25",
+    "split": "holdout",
+    "question": "合成手册 0039 中，深蓝来源解析的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0039",
+        "block": "synth-page-0039-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3783"
+      ]
+    ]
+  },
+  {
+    "id": "H26",
+    "split": "holdout",
+    "question": "合成手册 0040 中，灯塔任务调度的验证编号是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "synth-page-0040",
+        "block": "synth-page-0040-b0",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "3880"
+      ]
+    ]
+  },
+  {
+    "id": "N01",
+    "split": "holdout",
+    "question": "这些资料的年度经费预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N02",
+    "split": "holdout",
+    "question": "执行架构的碳排放是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N03",
+    "split": "holdout",
+    "question": "索引系统有多少真实用户？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N04",
+    "split": "holdout",
+    "question": "索引服务在十万页面下的实测 P95 是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N05",
+    "split": "holdout",
+    "question": "草稿缓存的电费成本是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N06",
+    "split": "holdout",
+    "question": "索引方案的年度招聘人数是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N07",
+    "split": "holdout",
+    "question": "知识库的上个月营业额是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "N08",
+    "split": "holdout",
+    "question": "这个系统有多少付费客户？",
+    "answerable": false,
+    "relevant": []
+  }
+]

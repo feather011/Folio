@@ -1,0 +1,18 @@
+{
+  "version": "folio-final03-candidate-v2",
+  "counts": {
+    "pages": 63,
+    "retrieval": 48,
+    "agent_tasks": 24,
+    "permission_cases": 3
+  },
+  "source_poc_manifest_sha256": "7f6c42209ab381997df36538235d6728211a521049270b52d0c0e814f4674426",
+  "hashes": {
+    "pages.json": "4884199e873a149826356d3bb5778704e42a3ff41c3e48f4a5d2b56796d681c2",
+    "retrieval.json": "7ee9bf9a9d08c9dae7913b91d47299e0add18a850bb1bec5bccb5e1b849d5ec9",
+    "agent_tasks.json": "384a74fefce1d766027cfc3dda67acd07cf78abd39eab2d61cd77a3e63e49606",
+    "permissions.json": "490cab7dda21199aeed3c5724f45de50f9944b8c09265cc6fb91215c97d42dd1",
+    "RUBRIC.md": "5f6df630671823ab013b39005323e90c7439d3634de64626c9b9d028e0d9ac92",
+    "build_dataset_v2.py": "d9e22db8b00051cf0cd45539a43dfcfa37742895ce8e2a80e04b1ec862e54b86"
+  }
+}

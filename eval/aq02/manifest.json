@@ -1,0 +1,17 @@
+{
+  "release": "folio-aq02-v1",
+  "date": "2026-12-12",
+  "baseline": "94266eede782b58ecfd0fdfa31ab8a06821825f9",
+  "encoding": "UTF-8 LF",
+  "hash": "sha256",
+  "files": {
+    "dev/gold.jsonl": "6c3de5318aff1986d496e720e0855bab6f0bc271b8454bfbf3e4deca8ca36310",
+    "dev/pages.jsonl": "75c56336ec93eff92653a3f8521e0c95091d41c937cfee0b925dce9694d7223d",
+    "dev/tasks.jsonl": "5a22fd5e061465db537bc9615f2cf85e6fb1b0a80d8ca137ee65b1b268a9e3f1",
+    "hold/gold.jsonl": "95f698c8f397abdf916deeb1e20bfa35b76f5e0d3089d5c082d6789b5cff10cf",
+    "hold/pages.jsonl": "68e64c8f0b894bd62c9b10104dedbb3c358c8dc6f5d800446f8beb5481e9ddc9",
+    "hold/tasks.jsonl": "e0ffc3066638ee59932b2e0cddafdabd6d222a713ebc44d5f94cba18e6b6056d",
+    "record.schema.json": "cf6ae1db92ff9e454ec474d45ed59661751ad94002dcc6cec2ca2080a6e1da0b",
+    "RUBRIC.md": "55de9cad31f0a8cd4a6604098eea1371d4afcd6518fab87920608febcbbcd1e5"
+  }
+}

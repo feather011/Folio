@@ -1,0 +1,8 @@
+[
+  {
+    "id": "IP01",
+    "actor": "alpha",
+    "workspace": "beta",
+    "expected": "deny"
+  }
+]

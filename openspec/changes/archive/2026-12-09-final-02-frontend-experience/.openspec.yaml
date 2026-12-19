@@ -1,0 +1,5 @@
+schema: spec-driven
+created: 2026-12-09
+goal: Deliver a consistent three-column workspace with reusable artifact
+  hosting, protected UI state, stable chat scrolling, responsive single-view
+  navigation, and diagnosed flushSync behavior.

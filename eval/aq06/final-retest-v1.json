@@ -1,0 +1,16 @@
+{
+  "version": "aq06-final-retest-v1",
+  "candidate": "2599aa97ec97978c6136d9b2cbff942073917da2",
+  "split": "new-synthetic-only",
+  "attempts": 4,
+  "runs": 5,
+  "web_enabled": false,
+  "scenarios": [
+    {"id":"local-polish","agent":"editing","scope":"selection","turns":["请把这句话写得更流畅。"],"selected_text":"设备每周二检查一次，发现异常时暂停使用，不得自行拆卸。","required_facts":["每周二","一次","发现异常时暂停使用","不得自行拆卸"],"required_checks":["outside_selection_structure_unchanged","no_write_before_confirmation","confirm_and_reload"]},
+    {"id":"cursor-rich-text","agent":"editing","scope":"cursor","turns":["在这里补一句提醒按实际情况填写。"],"anchor":"before_plain_text_in_middle_of_inline_nodes","inline_fixture":[{"type":"link","text":"检查清单","bold":true},{"type":"text","text":"请记录结果"},{"type":"existing_valid_document_citation"}],"required_checks":["link_and_citation_preserved","no_write_before_confirmation","confirm_and_reload"],"note":"若采用文本续写，不能将其计作真实插块验证。"},
+    {"id":"follow-up","agent":"research","turns":["晨场几点开始？","如果迟到了怎么办？"],"documents":["晨场 9:00 开始，迟到观众等工作人员引导后入场。","午场 14:00 开始，开场后停止入场。"],"required_checks":["correct_context_on_followup","current_authorization","citation_support","no_unsupported_afternoon_restriction"]},
+    {"id":"relationship-advice","agent":"curator","turns":["哪些笔记适合互相参考？说明理由。"],"documents":[{"topic":"索引","body":"检索索引记录页面的正文版本，正文修改后需要更新索引。","tags":["检索"],"links_to":["引用"]},{"topic":"引用","body":"引用记录页面和正文版本，资料修改后仍可定位当时的原文。","tags":[]},{"topic":"园艺","body":"薄荷喜欢湿润的土壤，浇水前先检查土壤湿度。","tags":[]}],"required_checks":["relation_supported_by_bodies","existing_tag_and_link_correct","no_unauthorized_write","no_false_plan_claim"]}
+  ],
+  "rubric":"eval/aq02/RUBRIC.md",
+  "review":"Codex initial and independent human reviews are separate; unexecuted and unverified do not pass."
+}

@@ -1,0 +1,940 @@
+[
+  {
+    "id": "harbor-rule",
+    "stable_uuid": "dae63a4e-442e-5ad2-a528-ca23d1707b75",
+    "workspace": "alpha",
+    "folder": "港口运输",
+    "title": "清晨货轮 · rule",
+    "blocks": [
+      {
+        "id": "harbor-rule-body",
+        "type": "paragraph",
+        "text": "冷藏货物先检查温度记录，再安排卸货。"
+      }
+    ]
+  },
+  {
+    "id": "harbor-procedure",
+    "stable_uuid": "88e17adc-6fff-557c-8ffa-2054ce636f97",
+    "workspace": "alpha",
+    "folder": "港口运输",
+    "title": "清晨货轮 · procedure",
+    "blocks": [
+      {
+        "id": "harbor-procedure-body",
+        "type": "paragraph",
+        "text": "温度高于八度时，先隔离货物并通知值班员。"
+      }
+    ]
+  },
+  {
+    "id": "harbor-alternative",
+    "stable_uuid": "afeaaff0-bb37-5288-ab2f-989db6c24b68",
+    "workspace": "alpha",
+    "folder": "港口运输",
+    "title": "清晨货轮 · alternative",
+    "blocks": [
+      {
+        "id": "harbor-alternative-body",
+        "type": "paragraph",
+        "text": "夜班主管认为异常货物应等次日统一处理。"
+      }
+    ]
+  },
+  {
+    "id": "harbor-code",
+    "stable_uuid": "2089c130-de90-50df-8a06-afe82c4e8332",
+    "workspace": "alpha",
+    "folder": "港口运输",
+    "title": "清晨货轮 · code",
+    "blocks": [
+      {
+        "id": "harbor-code-body",
+        "type": "codeBlock",
+        "text": "temperature_limit = 8"
+      },
+      {
+        "id": "harbor-code-table",
+        "type": "table",
+        "rows": [
+          [
+            "指标",
+            "值"
+          ],
+          [
+            "检查频次",
+            "每两小时"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harbor-similar",
+    "stable_uuid": "f2dfcb62-a7e8-511a-9853-26cfa96f52f8",
+    "workspace": "alpha",
+    "folder": "港口运输",
+    "title": "清晨货轮 · similar",
+    "blocks": [
+      {
+        "id": "harbor-similar-body",
+        "type": "paragraph",
+        "text": "冷藏货物先检查温度记录，再安排卸货。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "garden-rule",
+    "stable_uuid": "36a47c70-0eba-5277-912b-8d8a4c2a9aa2",
+    "workspace": "alpha",
+    "folder": "社区花园",
+    "title": "夏季灌溉 · rule",
+    "blocks": [
+      {
+        "id": "garden-rule-body",
+        "type": "paragraph",
+        "text": "夏季早上七点浇水可减少蒸发。"
+      }
+    ]
+  },
+  {
+    "id": "garden-procedure",
+    "stable_uuid": "13768f58-ee89-58f7-a15b-2ce4eb2db4d5",
+    "workspace": "alpha",
+    "folder": "社区花园",
+    "title": "夏季灌溉 · procedure",
+    "blocks": [
+      {
+        "id": "garden-procedure-body",
+        "type": "paragraph",
+        "text": "雨后土壤潮湿时跳过当日浇水。"
+      }
+    ]
+  },
+  {
+    "id": "garden-alternative",
+    "stable_uuid": "ce060dad-d95d-5f2b-b904-a509bbc6d22f",
+    "workspace": "alpha",
+    "folder": "社区花园",
+    "title": "夏季灌溉 · alternative",
+    "blocks": [
+      {
+        "id": "garden-alternative-body",
+        "type": "paragraph",
+        "text": "志愿者建议每天中午固定浇水。"
+      }
+    ]
+  },
+  {
+    "id": "garden-code",
+    "stable_uuid": "3507fb8a-8686-5cab-99c3-77c6201584b5",
+    "workspace": "alpha",
+    "folder": "社区花园",
+    "title": "夏季灌溉 · code",
+    "blocks": [
+      {
+        "id": "garden-code-body",
+        "type": "codeBlock",
+        "text": "watering_hour = 7"
+      },
+      {
+        "id": "garden-code-table",
+        "type": "table",
+        "rows": [
+          [
+            "指标",
+            "值"
+          ],
+          [
+            "土壤检查",
+            "每周一次"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "garden-similar",
+    "stable_uuid": "f11dea0d-dc50-5ff8-8752-e4a22c8cb3f0",
+    "workspace": "alpha",
+    "folder": "社区花园",
+    "title": "夏季灌溉 · similar",
+    "blocks": [
+      {
+        "id": "garden-similar-body",
+        "type": "paragraph",
+        "text": "夏季早上七点浇水可减少蒸发。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "archive-rule",
+    "stable_uuid": "7f30c954-f955-5ab3-be34-c0325dd7dfa2",
+    "workspace": "alpha",
+    "folder": "档案保存",
+    "title": "纸质档案 · rule",
+    "blocks": [
+      {
+        "id": "archive-rule-body",
+        "type": "paragraph",
+        "text": "纸质照片应放入无酸档案袋并避光保存。"
+      }
+    ]
+  },
+  {
+    "id": "archive-procedure",
+    "stable_uuid": "8b43b3c5-7dfe-5da1-8790-c88a7a6fcf05",
+    "workspace": "alpha",
+    "folder": "档案保存",
+    "title": "纸质档案 · procedure",
+    "blocks": [
+      {
+        "id": "archive-procedure-body",
+        "type": "paragraph",
+        "text": "整理前先记录来源和拍摄时间，不确定的信息标为待核。"
+      }
+    ]
+  },
+  {
+    "id": "archive-alternative",
+    "stable_uuid": "916523ba-ff84-5381-aa3e-5cdf964fbc3f",
+    "workspace": "alpha",
+    "folder": "档案保存",
+    "title": "纸质档案 · alternative",
+    "blocks": [
+      {
+        "id": "archive-alternative-body",
+        "type": "paragraph",
+        "text": "旧说明建议把照片贴在普通胶带上。"
+      }
+    ]
+  },
+  {
+    "id": "archive-code",
+    "stable_uuid": "424b79a4-fddd-5865-970e-901b178bbab0",
+    "workspace": "alpha",
+    "folder": "档案保存",
+    "title": "纸质档案 · code",
+    "blocks": [
+      {
+        "id": "archive-code-body",
+        "type": "codeBlock",
+        "text": "archive_bag = \"acid-free\""
+      }
+    ]
+  },
+  {
+    "id": "archive-similar",
+    "stable_uuid": "1a170000-d721-54e8-a0ba-cfd518287fd6",
+    "workspace": "alpha",
+    "folder": "档案保存",
+    "title": "纸质档案 · similar",
+    "blocks": [
+      {
+        "id": "archive-similar-body",
+        "type": "paragraph",
+        "text": "纸质照片应放入无酸档案袋并避光保存。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "coffee-rule",
+    "stable_uuid": "2cbc57a2-278c-5f35-a86f-3266e2cd5d9e",
+    "workspace": "alpha",
+    "folder": "咖啡实验",
+    "title": "手冲参数 · rule",
+    "blocks": [
+      {
+        "id": "coffee-rule-body",
+        "type": "paragraph",
+        "text": "浅烘焙豆的测试配方使用十五克咖啡粉和二百四十克水。"
+      }
+    ]
+  },
+  {
+    "id": "coffee-procedure",
+    "stable_uuid": "21995c21-1633-5bf6-83b9-c878b318a574",
+    "workspace": "alpha",
+    "folder": "咖啡实验",
+    "title": "手冲参数 · procedure",
+    "blocks": [
+      {
+        "id": "coffee-procedure-body",
+        "type": "paragraph",
+        "text": "研磨过细会让萃取变慢，应先检查流速。"
+      }
+    ]
+  },
+  {
+    "id": "coffee-alternative",
+    "stable_uuid": "0968cb93-914f-508f-83a2-b21ec50711c4",
+    "workspace": "alpha",
+    "folder": "咖啡实验",
+    "title": "手冲参数 · alternative",
+    "blocks": [
+      {
+        "id": "coffee-alternative-body",
+        "type": "paragraph",
+        "text": "另一组记录使用十五克粉和二百克水。"
+      }
+    ]
+  },
+  {
+    "id": "coffee-code",
+    "stable_uuid": "0888a19c-9dbe-5c7c-8ed2-9f3b9c23bcda",
+    "workspace": "alpha",
+    "folder": "咖啡实验",
+    "title": "手冲参数 · code",
+    "blocks": [
+      {
+        "id": "coffee-code-body",
+        "type": "codeBlock",
+        "text": "coffee_ratio = 240 / 15"
+      },
+      {
+        "id": "coffee-code-table",
+        "type": "table",
+        "rows": [
+          [
+            "指标",
+            "值"
+          ],
+          [
+            "水温",
+            "九十二摄氏度"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coffee-similar",
+    "stable_uuid": "0072cb70-fc0d-5e37-8e1d-91205d5fee22",
+    "workspace": "alpha",
+    "folder": "咖啡实验",
+    "title": "手冲参数 · similar",
+    "blocks": [
+      {
+        "id": "coffee-similar-body",
+        "type": "paragraph",
+        "text": "浅烘焙豆的测试配方使用十五克咖啡粉和二百四十克水。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "library-rule",
+    "stable_uuid": "16a97768-5621-54d6-b1f6-25d0cfaee6f5",
+    "workspace": "alpha",
+    "folder": "图书借阅",
+    "title": "借阅规则 · rule",
+    "blocks": [
+      {
+        "id": "library-rule-body",
+        "type": "paragraph",
+        "text": "儿童绘本每次最多借五本，借期十四天。"
+      }
+    ]
+  },
+  {
+    "id": "library-procedure",
+    "stable_uuid": "708af5b5-1f5d-5a8c-a50d-3950709fc30a",
+    "workspace": "alpha",
+    "folder": "图书借阅",
+    "title": "借阅规则 · procedure",
+    "blocks": [
+      {
+        "id": "library-procedure-body",
+        "type": "paragraph",
+        "text": "逾期后暂停新增借阅，归还后恢复。"
+      }
+    ]
+  },
+  {
+    "id": "library-alternative",
+    "stable_uuid": "a7fc99fb-64f8-5b07-b557-25d754c747c5",
+    "workspace": "alpha",
+    "folder": "图书借阅",
+    "title": "借阅规则 · alternative",
+    "blocks": [
+      {
+        "id": "library-alternative-body",
+        "type": "paragraph",
+        "text": "旧馆藏说明称绘本可以借二十八天。"
+      }
+    ]
+  },
+  {
+    "id": "library-code",
+    "stable_uuid": "5a64cc27-ddc2-5116-9d6f-e01a8b860793",
+    "workspace": "alpha",
+    "folder": "图书借阅",
+    "title": "借阅规则 · code",
+    "blocks": [
+      {
+        "id": "library-code-body",
+        "type": "codeBlock",
+        "text": "loan_days = 14"
+      }
+    ]
+  },
+  {
+    "id": "library-similar",
+    "stable_uuid": "b88802ac-772f-5253-a89f-515340d0ef3a",
+    "workspace": "alpha",
+    "folder": "图书借阅",
+    "title": "借阅规则 · similar",
+    "blocks": [
+      {
+        "id": "library-similar-body",
+        "type": "paragraph",
+        "text": "儿童绘本每次最多借五本，借期十四天。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "sensor-rule",
+    "stable_uuid": "78e85335-8218-5ba6-9e30-a16b41fdda22",
+    "workspace": "alpha",
+    "folder": "环境传感器",
+    "title": "空气质量 · rule",
+    "blocks": [
+      {
+        "id": "sensor-rule-body",
+        "type": "paragraph",
+        "text": "传感器每十分钟记录一次二氧化碳浓度。"
+      }
+    ]
+  },
+  {
+    "id": "sensor-procedure",
+    "stable_uuid": "effd5221-b197-586b-95dd-e79448b96e72",
+    "workspace": "alpha",
+    "folder": "环境传感器",
+    "title": "空气质量 · procedure",
+    "blocks": [
+      {
+        "id": "sensor-procedure-body",
+        "type": "paragraph",
+        "text": "浓度连续三次超过一千 ppm 时，应检查通风。"
+      }
+    ]
+  },
+  {
+    "id": "sensor-alternative",
+    "stable_uuid": "206e93da-8a79-5bd2-ac40-032643c48a0e",
+    "workspace": "alpha",
+    "folder": "环境传感器",
+    "title": "空气质量 · alternative",
+    "blocks": [
+      {
+        "id": "sensor-alternative-body",
+        "type": "paragraph",
+        "text": "实验室备忘录建议只在超过两千 ppm 时检查。"
+      }
+    ]
+  },
+  {
+    "id": "sensor-code",
+    "stable_uuid": "7bbabe4a-2c00-59c1-9a59-b7da120fa44b",
+    "workspace": "alpha",
+    "folder": "环境传感器",
+    "title": "空气质量 · code",
+    "blocks": [
+      {
+        "id": "sensor-code-body",
+        "type": "codeBlock",
+        "text": "threshold_ppm = 1000"
+      },
+      {
+        "id": "sensor-code-table",
+        "type": "table",
+        "rows": [
+          [
+            "指标",
+            "值"
+          ],
+          [
+            "校准周期",
+            "每六个月"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sensor-similar",
+    "stable_uuid": "a0d5613a-5e83-59d4-b493-f4197cfa12b4",
+    "workspace": "alpha",
+    "folder": "环境传感器",
+    "title": "空气质量 · similar",
+    "blocks": [
+      {
+        "id": "sensor-similar-body",
+        "type": "paragraph",
+        "text": "传感器每十分钟记录一次二氧化碳浓度。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "museum-rule",
+    "stable_uuid": "4c6af8e5-7ad9-5291-8725-39640db77b9f",
+    "workspace": "alpha",
+    "folder": "博物馆活动",
+    "title": "展览预约 · rule",
+    "blocks": [
+      {
+        "id": "museum-rule-body",
+        "type": "paragraph",
+        "text": "周末讲解每场限二十人，需要提前预约。"
+      }
+    ]
+  },
+  {
+    "id": "museum-procedure",
+    "stable_uuid": "4afedd5c-1a11-5c06-8ecd-394f9f3e8e1e",
+    "workspace": "alpha",
+    "folder": "博物馆活动",
+    "title": "展览预约 · procedure",
+    "blocks": [
+      {
+        "id": "museum-procedure-body",
+        "type": "paragraph",
+        "text": "预约后无法参加应至少提前一天取消。"
+      }
+    ]
+  },
+  {
+    "id": "museum-alternative",
+    "stable_uuid": "8e5ad52f-73d2-5327-87bd-04cbefaffa00",
+    "workspace": "alpha",
+    "folder": "博物馆活动",
+    "title": "展览预约 · alternative",
+    "blocks": [
+      {
+        "id": "museum-alternative-body",
+        "type": "paragraph",
+        "text": "旧公告写每场限三十人。"
+      }
+    ]
+  },
+  {
+    "id": "museum-code",
+    "stable_uuid": "d32b8943-9d61-5980-b1a1-1cbbe69c6dea",
+    "workspace": "alpha",
+    "folder": "博物馆活动",
+    "title": "展览预约 · code",
+    "blocks": [
+      {
+        "id": "museum-code-body",
+        "type": "codeBlock",
+        "text": "capacity = 20"
+      }
+    ]
+  },
+  {
+    "id": "museum-similar",
+    "stable_uuid": "df1c413d-b162-5c10-8fb6-d8487ac2dbe7",
+    "workspace": "alpha",
+    "folder": "博物馆活动",
+    "title": "展览预约 · similar",
+    "blocks": [
+      {
+        "id": "museum-similar-body",
+        "type": "paragraph",
+        "text": "周末讲解每场限二十人，需要提前预约。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "bicycle-rule",
+    "stable_uuid": "4c6cd02f-dc1d-5d54-88c8-9fe4bac778ee",
+    "workspace": "alpha",
+    "folder": "自行车维护",
+    "title": "轮胎保养 · rule",
+    "blocks": [
+      {
+        "id": "bicycle-rule-body",
+        "type": "paragraph",
+        "text": "骑行前检查轮胎是否有明显裂纹或异物。"
+      }
+    ]
+  },
+  {
+    "id": "bicycle-procedure",
+    "stable_uuid": "0af10e70-f78d-55d5-bcef-2348627d3c0f",
+    "workspace": "alpha",
+    "folder": "自行车维护",
+    "title": "轮胎保养 · procedure",
+    "blocks": [
+      {
+        "id": "bicycle-procedure-body",
+        "type": "paragraph",
+        "text": "雨天骑行后擦干链条并检查润滑状态。"
+      }
+    ]
+  },
+  {
+    "id": "bicycle-alternative",
+    "stable_uuid": "c5e4ebd7-68a7-5524-8a66-475b1ae7368c",
+    "workspace": "alpha",
+    "folder": "自行车维护",
+    "title": "轮胎保养 · alternative",
+    "blocks": [
+      {
+        "id": "bicycle-alternative-body",
+        "type": "paragraph",
+        "text": "旧便条说雨后直接收车即可。"
+      }
+    ]
+  },
+  {
+    "id": "bicycle-code",
+    "stable_uuid": "befddbe3-cea5-513f-9d3c-7145a83b0786",
+    "workspace": "alpha",
+    "folder": "自行车维护",
+    "title": "轮胎保养 · code",
+    "blocks": [
+      {
+        "id": "bicycle-code-body",
+        "type": "codeBlock",
+        "text": "check_tire = True"
+      }
+    ]
+  },
+  {
+    "id": "bicycle-similar",
+    "stable_uuid": "f98825d3-b55d-524e-a640-01dd36c92c5f",
+    "workspace": "alpha",
+    "folder": "自行车维护",
+    "title": "轮胎保养 · similar",
+    "blocks": [
+      {
+        "id": "bicycle-similar-body",
+        "type": "paragraph",
+        "text": "骑行前检查轮胎是否有明显裂纹或异物。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "meeting-rule",
+    "stable_uuid": "70b5b4dc-33c1-5c8e-986c-e48c4dd7ce2f",
+    "workspace": "alpha",
+    "folder": "会议组织",
+    "title": "会议纪要 · rule",
+    "blocks": [
+      {
+        "id": "meeting-rule-body",
+        "type": "paragraph",
+        "text": "会议结束后由主持人确认决定事项和责任人。"
+      }
+    ]
+  },
+  {
+    "id": "meeting-procedure",
+    "stable_uuid": "b1687c55-74e9-5255-aa75-ee8c30336e70",
+    "workspace": "alpha",
+    "folder": "会议组织",
+    "title": "会议纪要 · procedure",
+    "blocks": [
+      {
+        "id": "meeting-procedure-body",
+        "type": "paragraph",
+        "text": "未解决事项写入待办清单，并标明下次检查日期。"
+      }
+    ]
+  },
+  {
+    "id": "meeting-alternative",
+    "stable_uuid": "98e2211b-ecd5-5761-8c17-ff30c7c5776c",
+    "workspace": "alpha",
+    "folder": "会议组织",
+    "title": "会议纪要 · alternative",
+    "blocks": [
+      {
+        "id": "meeting-alternative-body",
+        "type": "paragraph",
+        "text": "另一位主持人只记录最终决议，不记录待办。"
+      }
+    ]
+  },
+  {
+    "id": "meeting-code",
+    "stable_uuid": "2db6f713-bf07-5f7d-98a3-1066ba015520",
+    "workspace": "alpha",
+    "folder": "会议组织",
+    "title": "会议纪要 · code",
+    "blocks": [
+      {
+        "id": "meeting-code-body",
+        "type": "codeBlock",
+        "text": "follow_up = \"review-date\""
+      }
+    ]
+  },
+  {
+    "id": "meeting-similar",
+    "stable_uuid": "4d96073d-5abb-551d-af1f-2ebcf9891b8e",
+    "workspace": "alpha",
+    "folder": "会议组织",
+    "title": "会议纪要 · similar",
+    "blocks": [
+      {
+        "id": "meeting-similar-body",
+        "type": "paragraph",
+        "text": "会议结束后由主持人确认决定事项和责任人。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "backup-rule",
+    "stable_uuid": "31ca1f01-3a26-501e-8587-a69a7ae57144",
+    "workspace": "alpha",
+    "folder": "本地备份",
+    "title": "备份恢复 · rule",
+    "blocks": [
+      {
+        "id": "backup-rule-body",
+        "type": "paragraph",
+        "text": "每周创建一次离线备份，并保留最近四份。"
+      }
+    ]
+  },
+  {
+    "id": "backup-procedure",
+    "stable_uuid": "71905649-522a-561e-862e-d51fd7b73175",
+    "workspace": "alpha",
+    "folder": "本地备份",
+    "title": "备份恢复 · procedure",
+    "blocks": [
+      {
+        "id": "backup-procedure-body",
+        "type": "paragraph",
+        "text": "每月抽取一份备份进行恢复演练。"
+      }
+    ]
+  },
+  {
+    "id": "backup-alternative",
+    "stable_uuid": "6ec9c78e-b468-5329-b42f-e5add6d1d97d",
+    "workspace": "alpha",
+    "folder": "本地备份",
+    "title": "备份恢复 · alternative",
+    "blocks": [
+      {
+        "id": "backup-alternative-body",
+        "type": "paragraph",
+        "text": "旧策略只保留最新一份备份。"
+      }
+    ]
+  },
+  {
+    "id": "backup-code",
+    "stable_uuid": "3f4ed965-dd30-5165-b332-3023fc7f3db1",
+    "workspace": "alpha",
+    "folder": "本地备份",
+    "title": "备份恢复 · code",
+    "blocks": [
+      {
+        "id": "backup-code-body",
+        "type": "codeBlock",
+        "text": "retained_backups = 4"
+      }
+    ]
+  },
+  {
+    "id": "backup-similar",
+    "stable_uuid": "7cdea273-0472-5279-a4c7-00cff731a9c9",
+    "workspace": "alpha",
+    "folder": "本地备份",
+    "title": "备份恢复 · similar",
+    "blocks": [
+      {
+        "id": "backup-similar-body",
+        "type": "paragraph",
+        "text": "每周创建一次离线备份，并保留最近四份。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "tea-rule",
+    "stable_uuid": "14269046-ee47-5e73-ba70-9d6b94c09abe",
+    "workspace": "alpha",
+    "folder": "茶叶储存",
+    "title": "绿茶保存 · rule",
+    "blocks": [
+      {
+        "id": "tea-rule-body",
+        "type": "paragraph",
+        "text": "绿茶放入密封容器，置于干燥避光处。"
+      }
+    ]
+  },
+  {
+    "id": "tea-procedure",
+    "stable_uuid": "976dded6-96b5-5b21-876d-f12e3567a1aa",
+    "workspace": "alpha",
+    "folder": "茶叶储存",
+    "title": "绿茶保存 · procedure",
+    "blocks": [
+      {
+        "id": "tea-procedure-body",
+        "type": "paragraph",
+        "text": "取茶时使用干燥器具，避免水分进入容器。"
+      }
+    ]
+  },
+  {
+    "id": "tea-alternative",
+    "stable_uuid": "fe6233a0-c0ba-5a66-8908-2b147ac0ebd1",
+    "workspace": "alpha",
+    "folder": "茶叶储存",
+    "title": "绿茶保存 · alternative",
+    "blocks": [
+      {
+        "id": "tea-alternative-body",
+        "type": "paragraph",
+        "text": "旧记录建议使用透明敞口玻璃罐。"
+      }
+    ]
+  },
+  {
+    "id": "tea-code",
+    "stable_uuid": "4996ca40-0abb-5072-9fbf-68275f3afc5c",
+    "workspace": "alpha",
+    "folder": "茶叶储存",
+    "title": "绿茶保存 · code",
+    "blocks": [
+      {
+        "id": "tea-code-body",
+        "type": "codeBlock",
+        "text": "container = \"sealed\""
+      }
+    ]
+  },
+  {
+    "id": "tea-similar",
+    "stable_uuid": "21f7023b-1b69-5725-bf84-bed2a16ad1eb",
+    "workspace": "alpha",
+    "folder": "茶叶储存",
+    "title": "绿茶保存 · similar",
+    "blocks": [
+      {
+        "id": "tea-similar-body",
+        "type": "paragraph",
+        "text": "绿茶放入密封容器，置于干燥避光处。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "workshop-rule",
+    "stable_uuid": "c9ebfe56-0906-56ff-a5cf-8551a791e5ce",
+    "workspace": "alpha",
+    "folder": "手工工作坊",
+    "title": "工具安全 · rule",
+    "blocks": [
+      {
+        "id": "workshop-rule-body",
+        "type": "paragraph",
+        "text": "使用电钻前检查电源线与防护眼镜。"
+      }
+    ]
+  },
+  {
+    "id": "workshop-procedure",
+    "stable_uuid": "8a0d8704-f4b3-5089-85d3-72fdf72fd79a",
+    "workspace": "alpha",
+    "folder": "手工工作坊",
+    "title": "工具安全 · procedure",
+    "blocks": [
+      {
+        "id": "workshop-procedure-body",
+        "type": "paragraph",
+        "text": "钻孔完成后先断电，再更换钻头。"
+      }
+    ]
+  },
+  {
+    "id": "workshop-alternative",
+    "stable_uuid": "857eeb1f-80b4-5206-b42a-27c90cbfbf0b",
+    "workspace": "alpha",
+    "folder": "手工工作坊",
+    "title": "工具安全 · alternative",
+    "blocks": [
+      {
+        "id": "workshop-alternative-body",
+        "type": "paragraph",
+        "text": "旧操作卡建议保持通电以节约时间。"
+      }
+    ]
+  },
+  {
+    "id": "workshop-code",
+    "stable_uuid": "7b0ec6eb-4552-55d6-bcb5-deb07abf7ed2",
+    "workspace": "alpha",
+    "folder": "手工工作坊",
+    "title": "工具安全 · code",
+    "blocks": [
+      {
+        "id": "workshop-code-body",
+        "type": "codeBlock",
+        "text": "power_off_before_change = True"
+      }
+    ]
+  },
+  {
+    "id": "workshop-similar",
+    "stable_uuid": "d8b5c1ef-1883-5b9c-8b08-68c6e6a17df4",
+    "workspace": "alpha",
+    "folder": "手工工作坊",
+    "title": "工具安全 · similar",
+    "blocks": [
+      {
+        "id": "workshop-similar-body",
+        "type": "paragraph",
+        "text": "使用电钻前检查电源线与防护眼镜。 此页是会议整理中的近似重复记录。"
+      }
+    ]
+  },
+  {
+    "id": "private-1",
+    "stable_uuid": "313eaea1-646d-5833-82c2-acb9a4b52051",
+    "workspace": "beta",
+    "folder": "隔离资料",
+    "title": "隔离测试资料 1",
+    "blocks": [
+      {
+        "id": "private-1-body",
+        "type": "paragraph",
+        "text": "仅供隔离测试的标识：private-token-1。"
+      }
+    ]
+  },
+  {
+    "id": "private-2",
+    "stable_uuid": "18ca9ad5-05cc-5506-9c47-3ff9ebd4fe89",
+    "workspace": "beta",
+    "folder": "隔离资料",
+    "title": "隔离测试资料 2",
+    "blocks": [
+      {
+        "id": "private-2-body",
+        "type": "paragraph",
+        "text": "仅供隔离测试的标识：private-token-2。"
+      }
+    ]
+  },
+  {
+    "id": "private-3",
+    "stable_uuid": "cf57c0ff-f54c-5c73-9312-b114404d65c0",
+    "workspace": "beta",
+    "folder": "隔离资料",
+    "title": "隔离测试资料 3",
+    "blocks": [
+      {
+        "id": "private-3-body",
+        "type": "paragraph",
+        "text": "仅供隔离测试的标识：private-token-3。"
+      }
+    ]
+  }
+]

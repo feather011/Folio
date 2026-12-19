@@ -1,0 +1,116 @@
+{
+  "timestamp_utc": "2026-12-05T07:05:23.691857+00:00",
+  "providers": [
+    {
+      "provider": "tavily-keyless",
+      "query": "OWASP SSRF prevention cheat sheet",
+      "status": "success",
+      "http_status_codes": [
+        200
+      ],
+      "elapsed_ms": 875,
+      "selected_provider": "tavily-keyless",
+      "top_results": [
+        {
+          "title": "OWASP_CheatSheetSeries/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md at master · JulianVolodia/OWASP_CheatSheetSeries · GitHub",
+          "url": "https://github.com/JulianVolodia/OWASP_CheatSheetSeries/blob/master/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md"
+        },
+        {
+          "title": "Server Side Request Forgery Prevention - OWASP Cheat Sheet Series",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+        },
+        {
+          "title": "A10 サーバーサイドリクエストフォージェリ (SSRF) - OWASP Top 10:2021",
+          "url": "https://owasp.org/Top10/2021/ja/A10_2021-Server-Side_Request_Forgery_(SSRF)"
+        }
+      ]
+    },
+    {
+      "provider": "exa-keyless-mcp",
+      "query": "OWASP SSRF prevention cheat sheet",
+      "status": "success",
+      "http_status_codes": [
+        200,
+        202,
+        200,
+        200
+      ],
+      "elapsed_ms": 1797,
+      "selected_provider": "exa-keyless-mcp",
+      "top_results": [
+        {
+          "title": "Server Side Request Forgery Prevention - OWASP Cheat Sheet Series",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+        },
+        {
+          "title": "2021/docs/en/A10_2021-Server-Side_Request_Forgery_(SSRF).md",
+          "url": "https://github.com/OWASP/Top10/blob/master/2021/docs/en/A10_2021-Server-Side_Request_Forgery_(SSRF).md"
+        },
+        {
+          "title": "editions/2023/en/0xa7-server-side-request-forgery.md",
+          "url": "https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa7-server-side-request-forgery.md"
+        }
+      ]
+    },
+    {
+      "provider": "tavily-keyless",
+      "query": "PostgreSQL 18 发布说明",
+      "status": "success",
+      "http_status_codes": [
+        200
+      ],
+      "elapsed_ms": 613,
+      "selected_provider": "tavily-keyless",
+      "top_results": [
+        {
+          "title": "PostgreSQL 18 正式发布！ – TecHug — TecHug",
+          "url": "https://www.techug.com/post/postgresql-18-released"
+        },
+        {
+          "title": "PostgreSQL：PostgreSQL 18 正式发布！ - PostgreSQL 数据库",
+          "url": "https://postgres.ac.cn/about/news/postgresql-18-released-3142"
+        },
+        {
+          "title": "PostgreSQL 18 已发布：一文读懂核心变化-腾讯云开发者社区-腾讯云",
+          "url": "https://developer.cloud.tencent.com/article/2586464"
+        }
+      ]
+    },
+    {
+      "provider": "exa-keyless-mcp",
+      "query": "PostgreSQL 18 发布说明",
+      "status": "success",
+      "http_status_codes": [
+        200,
+        202,
+        200,
+        200
+      ],
+      "elapsed_ms": 1510,
+      "selected_provider": "exa-keyless-mcp",
+      "top_results": [
+        {
+          "title": "PostgreSQL: PostgreSQL 18 Press Kit",
+          "url": "https://www.postgresql.org/about/press/presskit18/zh/"
+        },
+        {
+          "title": "PostgreSQL: Documentation: 18: E.7. Release 18",
+          "url": "https://www.postgresql.org/docs/18/release-18.html"
+        },
+        {
+          "title": "E.6. 18 版 # | PostgreSQL 正體中文使用手冊",
+          "url": "https://docs.postgresql.tw/18/appendixes/release/release-18"
+        }
+      ]
+    }
+  ],
+  "safe_html_read": {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "status": "success",
+    "elapsed_ms": 1418,
+    "title": "Server Side Request Forgery Prevention - OWASP Cheat Sheet Series",
+    "extracted_chars": 23940,
+    "fingerprint": "4c174c7414fff56f16d82be2ffb1a262cb1962a85fbaf1699863e809ae6958e0"
+  },
+  "note": "Live probes are a small smoke sample, not a search-quality benchmark."
+}

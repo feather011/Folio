@@ -1,0 +1,10 @@
+[
+  {"id":"DN01","question":"索引方案的内存上限是多少 GB？","relevant":[]},
+  {"id":"DN02","question":"native parser 需要多少 CPU 核心？","relevant":[]},
+  {"id":"DN03","question":"草稿缓存经过多少分钟会自动过期？","relevant":[]},
+  {"id":"DN04","question":"每次 Agent 执行的价格是多少美元？","relevant":[]},
+  {"id":"DN05","question":"worker 租约的有效期是几分钟？","relevant":[]},
+  {"id":"DN06","question":"重建索引需要哪种 GPU？","relevant":[]},
+  {"id":"DN07","question":"引用数据占用多少 GB 磁盘空间？","relevant":[]},
+  {"id":"DN08","question":"失败运行保留多少天后自动删除？","relevant":[]}
+]

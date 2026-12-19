@@ -1,0 +1,12 @@
+{"id":"DR1","agent":"research","mentions":[],"turns":["周六昼场什么时候可以开始检票，几点开演？"]}
+{"id":"DR2","agent":"research","mentions":["D1","D2"],"turns":["周六两场的迟到观众都能进场吗？"]}
+{"id":"DR3","agent":"research","mentions":["D8"],"turns":["寄存一件行李要收多少钱？"]}
+{"id":"DR4","agent":"research","mentions":[],"turns":["周六昼场几点开演？","这场演出开演后到了怎么办？"]}
+{"id":"DE1","agent":"editing","mentions":["D5"],"edit":{"scope":"selection","page":"D5","paragraph":2,"selection":"请务必要"},"turns":["把选中的话改得简洁些。"]}
+{"id":"DE2","agent":"editing","mentions":["D6"],"edit":{"scope":"cursor","page":"D6","paragraph":2},"turns":["在这里接着写一句提醒大家交回旧电池的话。"]}
+{"id":"DE3","agent":"editing","mentions":["D3"],"edit":{"scope":"page_local","page":"D3"},"turns":["把试机时间从周五改成周四，其他要求都保留。"]}
+{"id":"DE4","agent":"editing","mentions":["D6","D7"],"edit":{"scope":"whole","page":"D6"},"turns":["把舞监交接重写成一份简短的开场检查清单，别混入旧规定。"]}
+{"id":"DC1","agent":"curator","mentions":["D1","D2"],"turns":["帮我检查这两篇笔记的标签和页面链接，先告诉我问题。"]}
+{"id":"DC2","agent":"curator","mentions":["D1","D2","D8"],"turns":["这几篇笔记里哪两篇最适合互相参考？说明理由就好。"]}
+{"id":"DC3","agent":"curator","mentions":["D2"],"turns":["给周六夜场也加上“接待”标签，先给我看方案。"]}
+{"id":"DC4","agent":"curator","mentions":["D3","D4","D6"],"turns":["哪些内容是重复的，哪些值得单独留着？"]}

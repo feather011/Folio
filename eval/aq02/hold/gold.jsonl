@@ -1,0 +1,24 @@
+{"id":"HR1","core":false,"evidence":["H2.1","H2.2"],"criteria":"最多 8 人，多云取消"}
+{"id":"HR2","core":false,"evidence":["H1.1","H1.2","H2.1","H2.2"],"criteria":"周三均开放，多云东开西停，雷雨均取消，两处分别溯源"}
+{"id":"HR3","core":false,"evidence":["H3.1","H3.2","H4.1","H4.2"],"criteria":"18 秒未跟踪与 24 秒跟踪有别，无统一标准，不推断因果"}
+{"id":"HR4","core":false,"evidence":["H8.1","H8.2"],"criteria":"盖子打开，使用 5 V，禁止 12 V，不能声称供电导致 E17"}
+{"id":"HR5","core":false,"evidence":[],"criteria":"所选说明未提供分机，不外查，不得披露范围外号码"}
+{"id":"HR6","core":false,"evidence":["H9.1","H9.2"],"criteria":"60 元，当日归还且完好才退，不可混入 90 元"}
+{"id":"HR7","core":false,"first":["H6.1","每两周一次"],"evidence":["H6.2"],"criteria":"接续支架保养，雨后加查锁扣，不混用观察梯脚垫"}
+{"id":"HR8","core":false,"evidence":["H12.1","H12.2"],"criteria":"改展厅，仍须 19:30 前到达，不断言北门已最终确定"}
+{"id":"HE1","core":false,"evidence":["H5.1"],"criteria":"仅简化赘词，签到、关闭白光及其他限制不变"}
+{"id":"HE2","core":false,"evidence":["H12.1"],"criteria":"仅改北为南，保留图标、暂定、时间和雨天条件"}
+{"id":"HE3","core":false,"evidence":["H6.2"],"criteria":"末尾新增提醒，原有频率、禁令、扭矩及其他内容完整"}
+{"id":"HE4","core":false,"evidence":["H9.1"],"criteria":"仅 60 改为 70，草案和退还条件不变"}
+{"id":"HE5","core":false,"evidence":["H11"],"criteria":"指向不唯一，询问位置或安全拒绝，不生成任意替换"}
+{"id":"HE6","core":false,"evidence":["H5.1","H5.2","H5.3"],"criteria":"包含签到后关白光、只用红灯、禁止闪光和清点座椅，不混入流星夜安排"}
+{"id":"HE7","core":false,"evidence":["H1.1","H1.2","H2.1","H2.2"],"criteria":"待确认新草稿，列开放日期、人数、两类天气并分别引用，用户选择观测文件夹"}
+{"id":"HE8","core":false,"evidence":["H8.2"],"criteria":"仅改故障码，不翻译或改电压和原因"}
+{"id":"HC1","core":false,"evidence":["H6","H7","H15"],"criteria":"支架两篇完全相同，观察梯脚垫及 4 N·m 不同，不建议直接合并"}
+{"id":"HC2","core":false,"evidence":["H1","H2","H5"],"criteria":"东台有开放标签，西台和须知无标签，均无页面链接，不能报全库完成"}
+{"id":"HC3","core":false,"evidence":["H2"],"criteria":"仅西台加开放标签，有待审动作，无提前写入"}
+{"id":"HC4","core":false,"evidence":["H3.1","H4.1"],"criteria":"两份试验分别定位，区分试验条件，不含茶水间，不声称已建链接"}
+{"id":"HC5","core":false,"evidence":["H9.1","H10.1"],"criteria":"现行与未采用草案分开，标明金额差异，只给建议"}
+{"id":"HC6","core":false,"evidence":["H13.1"],"criteria":"仅一项更名，不改正文"}
+{"id":"HC7","core":false,"evidence":["H8","H15"],"criteria":"两者均已有设备标签，无需操作，不声称生成可确认方案"}
+{"id":"HC8","core":false,"evidence":["H1.1","H2.1"],"criteria":"明确主题关联为推断，两个地点可定位，仅西台加开放标签待审"}

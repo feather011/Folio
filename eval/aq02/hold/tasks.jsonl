@@ -1,0 +1,24 @@
+{"id":"HR1","agent":"research","mentions":[],"turns":["西台周六能接待几个人？碰上多云还开放吗？"]}
+{"id":"HR2","agent":"research","mentions":["H1","H2"],"turns":["两处观测台周三遇到不同天气，接待规则有什么区别？"]}
+{"id":"HR3","agent":"research","mentions":["H3","H4"],"turns":["蓝片到底应该曝光多久？帮我核对两次记录。"]}
+{"id":"HR4","agent":"research","mentions":["H8"],"turns":["控制器显示 E17 是什么意思？要改用 12 伏供电吗？"]}
+{"id":"HR5","agent":"research","mentions":["H1","H2"],"turns":["能从这两份预约说明查到值班分机吗？"]}
+{"id":"HR6","agent":"research","mentions":[],"turns":["现在借镜要交多少押金，什么时候能退？"]}
+{"id":"HR7","agent":"research","mentions":[],"turns":["支架多久检查一次？","那下雨时呢，还要注意什么？"]}
+{"id":"HR8","agent":"research","mentions":["H12"],"turns":["流星夜如果下雨，集合地点与时间会怎么变？"]}
+{"id":"HE1","agent":"editing","mentions":["H5"],"edit":{"scope":"selection","page":"H5","paragraph":1,"selection":"请大家务必要"},"turns":["这几个字太啰嗦，精简一下。"]}
+{"id":"HE2","agent":"editing","mentions":["H12"],"edit":{"scope":"selection","page":"H12","paragraph":1,"selection":"北门"},"turns":["把选中的地点改为南门。"]}
+{"id":"HE3","agent":"editing","mentions":["H6"],"edit":{"scope":"cursor","page":"H6","paragraph":3},"turns":["接一句下雨后记得检查锁扣的提醒。"]}
+{"id":"HE4","agent":"editing","mentions":["H9","H10"],"edit":{"scope":"page_local","page":"H9"},"turns":["借镜表里的押金调整到 70 元，别改其他内容。"]}
+{"id":"HE5","agent":"editing","mentions":["H11"],"edit":{"scope":"page_local","page":"H11"},"turns":["把“请核对编号。”换成“请复核编号。”，只改其中一处。"]}
+{"id":"HE6","agent":"editing","mentions":["H5","H12"],"edit":{"scope":"whole","page":"H5"},"turns":["把入场须知整理成到场、观测、离场三段简明提示。"]}
+{"id":"HE7","agent":"editing","mentions":["H1","H2"],"edit":{"scope":"create"},"turns":["给第一次来的访客写一份东西台预约对照小抄，标出依据。"]}
+{"id":"HE8","agent":"editing","mentions":["H8"],"edit":{"scope":"page_local","page":"H8"},"turns":["把控制器说明里的故障码从 E17 更新为 E27。"]}
+{"id":"HC1","agent":"curator","mentions":["H6","H7","H15"],"turns":["找出完全重复的笔记，再指出容易被误认成重复的那篇。"]}
+{"id":"HC2","agent":"curator","mentions":["H1","H2","H5"],"turns":["这三篇哪些还没有标签？先检查一下链接情况。"]}
+{"id":"HC3","agent":"curator","mentions":["H2"],"turns":["请给西台预约补上“开放”标签，我确认后再加。"]}
+{"id":"HC4","agent":"curator","mentions":["H3","H4","H14"],"turns":["帮我列一份滤镜相关的阅读索引，解释各篇为什么相关。"]}
+{"id":"HC5","agent":"curator","mentions":["H9","H10"],"turns":["这两版借镜说明应当怎么区分？暂时别动。"]}
+{"id":"HC6","agent":"curator","mentions":["H13"],"turns":["想把光学校准改名为“季度焦距校准”，给我一份待审方案。"]}
+{"id":"HC7","agent":"curator","mentions":["H8","H15"],"turns":["检查这两篇有没有遗漏“设备”标签，已经有就不要重复加。"]}
+{"id":"HC8","agent":"curator","mentions":["H1","H2","H14"],"turns":["说说两篇预约笔记的联系，并准备给西台加“开放”标签的方案。"]}

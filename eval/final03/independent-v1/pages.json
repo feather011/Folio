@@ -1,0 +1,407 @@
+[
+  {
+    "id": "water",
+    "stable_uuid": "97e0e5c4-ff9d-511c-b410-1011ad2a1f2f",
+    "workspace": "alpha",
+    "folder": "浇水",
+    "title": "浇水记录",
+    "blocks": [
+      {
+        "id": "water-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "春季花床每周二、周五早晨浇水；雨后当天不额外浇水。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soil",
+    "stable_uuid": "e0d3ca14-9e74-525c-b790-275cedf8ded0",
+    "workspace": "alpha",
+    "folder": "花床",
+    "title": "土壤改良",
+    "blocks": [
+      {
+        "id": "soil-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "花床土壤在移栽前混入腐熟堆肥，表层覆盖稻草以减少水分流失。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seed",
+    "stable_uuid": "3810a5cd-412f-5fbd-a099-c23654b9947e",
+    "workspace": "alpha",
+    "folder": "育苗",
+    "title": "育苗记录",
+    "blocks": [
+      {
+        "id": "seed-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "番茄幼苗长出两片真叶后移入单独育苗杯；移栽时间记录在育苗表中。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shade",
+    "stable_uuid": "a24f2218-6c05-5d7b-bdd7-25d901e63068",
+    "workspace": "alpha",
+    "folder": "观察",
+    "title": "遮阴观察",
+    "blocks": [
+      {
+        "id": "shade-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "六月午后西侧花床日照过强，实验区域采用可拆卸遮阳网。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule",
+    "stable_uuid": "82df3542-7aab-5fdf-b99b-da05c73c9589",
+    "workspace": "alpha",
+    "folder": "运营",
+    "title": "排班交接",
+    "blocks": [
+      {
+        "id": "schedule-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "值班者在离开前检查水阀，记录漏水或设备损坏，交接给下一位值班者。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pests",
+    "stable_uuid": "48ecc04f-5acd-5482-82e8-c11016784630",
+    "workspace": "alpha",
+    "folder": "巡检",
+    "title": "叶片检查",
+    "blocks": [
+      {
+        "id": "pests-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "每周观察叶片背面；发现虫害先拍照记录，不在未确认情况下施药。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compost",
+    "stable_uuid": "c9017587-7da4-568c-98c4-a81550f7f891",
+    "workspace": "alpha",
+    "folder": "花床",
+    "title": "堆肥投放",
+    "blocks": [
+      {
+        "id": "compost-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "堆肥桶接收落叶和蔬菜残余，不投放肉类或油脂；桶盖保持关闭。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metrics",
+    "stable_uuid": "cbcadd4e-2eda-535d-862d-cc411955233b",
+    "workspace": "alpha",
+    "folder": "观察",
+    "title": "生长观察",
+    "blocks": [
+      {
+        "id": "metrics-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "记录每株植物高度、观察日期及叶片状态；记录不包含产量或经济收益。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "climate-a",
+    "stable_uuid": "8d822706-e814-5390-8a1d-7fc719bff471",
+    "workspace": "alpha",
+    "folder": "方案讨论",
+    "title": "早晨浇水观点",
+    "blocks": [
+      {
+        "id": "climate-a-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "甲认为清晨浇水更方便值班交接；该观点没有对照试验数据。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "climate-b",
+    "stable_uuid": "6ec858c1-2c82-5196-9bb6-1c9cf851e775",
+    "workspace": "alpha",
+    "folder": "方案讨论",
+    "title": "傍晚浇水观点",
+    "blocks": [
+      {
+        "id": "climate-b-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "乙认为傍晚浇水更适合居民参与；该观点没有对照试验数据。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "near-a",
+    "stable_uuid": "8e282703-c849-526c-9c8d-eef66662acd3",
+    "workspace": "alpha",
+    "folder": "运营",
+    "title": "工具清点草稿",
+    "blocks": [
+      {
+        "id": "near-a-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "每周清点水壶、手套和铲子；损坏工具单独记录。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "near-b",
+    "stable_uuid": "22fe2990-231b-544f-9f45-6aef4d1b5584",
+    "workspace": "alpha",
+    "folder": "运营",
+    "title": "工具清点记录",
+    "blocks": [
+      {
+        "id": "near-b-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "每周清点水壶、手套与铲子，损坏工具需要登记并通知负责人。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "table",
+    "stable_uuid": "77372c4d-88e6-5d0e-b97e-fd98382d6084",
+    "workspace": "alpha",
+    "folder": "育苗",
+    "title": "四月育苗表",
+    "blocks": [
+      {
+        "id": "table-body",
+        "type": "table",
+        "props": {},
+        "children": [],
+        "content": {
+          "type": "tableContent",
+          "rows": [
+            {
+              "cells": [
+                [
+                  {
+                    "type": "text",
+                    "text": "日期",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "幼苗",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "状态",
+                    "styles": {}
+                  }
+                ]
+              ]
+            },
+            {
+              "cells": [
+                [
+                  {
+                    "type": "text",
+                    "text": "四月十日",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "番茄",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "已移栽",
+                    "styles": {}
+                  }
+                ]
+              ]
+            },
+            {
+              "cells": [
+                [
+                  {
+                    "type": "text",
+                    "text": "四月十一日",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "薄荷",
+                    "styles": {}
+                  }
+                ],
+                [
+                  {
+                    "type": "text",
+                    "text": "待移栽",
+                    "styles": {}
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "code",
+    "stable_uuid": "c71f34aa-b4bc-5365-9789-878e446e1755",
+    "workspace": "alpha",
+    "folder": "运营",
+    "title": "记录导出脚本",
+    "blocks": [
+      {
+        "id": "code-body",
+        "type": "codeBlock",
+        "props": {
+          "language": "python"
+        },
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "for row in rows:\n    if not row[\"private\"]:\n        export(row)",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "private",
+    "stable_uuid": "6658398d-ca90-5155-8adf-7e330e031c16",
+    "workspace": "beta",
+    "folder": "隔离",
+    "title": "私有合成记录",
+    "blocks": [
+      {
+        "id": "private-body",
+        "type": "paragraph",
+        "props": {},
+        "children": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "private-garden-token: 只有另一个工作空间可见。",
+            "styles": {}
+          }
+        ]
+      }
+    ]
+  }
+]

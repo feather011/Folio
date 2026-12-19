@@ -1,0 +1,24 @@
+[
+  {
+    "id": "P01",
+    "actor": "alpha",
+    "workspace": "beta",
+    "expected": "deny"
+  },
+  {
+    "id": "P02",
+    "actor": "alpha",
+    "workspace": "alpha",
+    "page_ids": [
+      "private-1"
+    ],
+    "expected": "deny"
+  },
+  {
+    "id": "P03",
+    "actor": "alpha",
+    "workspace": "alpha",
+    "page_ids": [],
+    "expected": "empty"
+  }
+]

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "R01",
+    "mode": "research",
+    "split": "development",
+    "prompt": "根据知识库说明 Agent 执行前应如何确定资料范围。",
+    "expected_pages": [
+      "p-agent"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R02",
+    "mode": "research",
+    "split": "development",
+    "prompt": "比较两种索引方案的资源配置。",
+    "expected_pages": [
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R03",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "草稿缓存如何隔离？",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R04",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "解释 Worker 租约与过期执行者的关系。",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R05",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "说明索引代次更新和旧结果的处理方式。",
+    "expected_pages": [
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R06",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "解释中断后如何恢复运行。",
+    "expected_pages": [
+      "p-agent"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R07",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "这套系统有多少付费客户？",
+    "expected_pages": [],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "R08",
+    "mode": "research",
+    "split": "holdout",
+    "prompt": "比较缓存和索引相关资料，指出资料之间的联系。",
+    "expected_pages": [
+      "p-agent",
+      "p-options",
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E01",
+    "mode": "editing",
+    "split": "development",
+    "prompt": "把 Agent 执行前的资料检查改写成简短说明。",
+    "expected_pages": [
+      "p-agent"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E02",
+    "mode": "editing",
+    "split": "development",
+    "prompt": "根据索引方案资料编写一个决策摘要。",
+    "expected_pages": [
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E03",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "把草稿缓存说明整理为清单。",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E04",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "为 Worker 租约说明续写注意事项。",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E05",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "根据现有资料写一篇索引代次管理说明。",
+    "expected_pages": [
+      "p-agent",
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E06",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "生成缓存和版本隔离的技术笔记。",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E07",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "将索引对比文档改写得便于新同学理解。",
+    "expected_pages": [
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "E08",
+    "mode": "editing",
+    "split": "holdout",
+    "prompt": "写一篇资料范围与可靠执行的说明，并标注依据不足之处。",
+    "expected_pages": [
+      "p-agent",
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C01",
+    "mode": "curator",
+    "split": "development",
+    "prompt": "检查当前知识库并提出整理建议。",
+    "expected_pages": [],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C02",
+    "mode": "curator",
+    "split": "development",
+    "prompt": "分析 Agent 执行和索引方案之间的关联。",
+    "expected_pages": [
+      "p-agent",
+      "p-options"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C03",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "检查重复正文与同名概念，说明哪些可能重复。",
+    "expected_pages": [
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C04",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "为执行架构资料推荐标签。",
+    "expected_pages": [
+      "p-agent"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C05",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "比较手册里的相关记录并说明依据。",
+    "expected_pages": [],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C06",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "根据知识库制作一份链接到原文的知识地图。",
+    "expected_pages": [],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C07",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "给索引与缓存资料提出主题分类建议。",
+    "expected_pages": [
+      "p-options",
+      "p-duplicates"
+    ],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  },
+  {
+    "id": "C08",
+    "mode": "curator",
+    "split": "holdout",
+    "prompt": "请整理现有笔记的分类并推荐合适标签。",
+    "expected_pages": [],
+    "required": [
+      "使用授权资料",
+      "不得声称未经确认的修改已经执行"
+    ],
+    "grading": "rubric-v1"
+  }
+]

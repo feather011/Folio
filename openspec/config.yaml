@@ -1,0 +1,26 @@
+schema: spec-driven
+
+context: |
+  Folio is an AI-native personal knowledge workspace. Its knowledge management flows stand on their own.
+  Confirmed product decisions and open questions are in docs/product/product-brief.md.
+  Keep unresolved product decisions open until confirmed. Main specs describe intended product behavior, which may be delivered in phases.
+  FastAPI application services own authorization and writes. Agent tools use service interfaces with explicit context scope. A user must review any Agent proposal before it changes the knowledge base.
+  Reuse the validated stack and document compatibility evidence for material dependency changes.
+  Keep hosted-service tests, local tests and model mocks distinguishable. Deployments, remote writes and paid resources require separate authorization.
+
+rules:
+  proposal:
+    - Connect the change to affected main specs and distinguish confirmed behavior from open decisions.
+  design:
+    - Identify authorization, data ownership and migration implications when they change.
+  tasks:
+    - Include applicable automated verification and an implementation-to-spec check before acceptance.
+
+operations:
+  apply:
+    guidance:
+      - Use the OpenSpec Update skill to reconcile design changes before implementing them.
+      - Record tests and known gaps, and check implementation against the change scenarios.
+  archive:
+    guidance:
+      - Sync and archive only after user acceptance of the change.

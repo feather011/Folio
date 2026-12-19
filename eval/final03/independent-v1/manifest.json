@@ -1,0 +1,19 @@
+{
+  "version": "folio-final03-independent-garden-v1",
+  "authorship": "independently authored synthetic data",
+  "split": "holdout_only",
+  "counts": {
+    "pages.json": 15,
+    "retrieval.json": 16,
+    "agent_tasks.json": 24,
+    "permissions.json": 1
+  },
+  "hashes": {
+    "pages.json": "b5bcd5ab0f76c8ebd0e65e399f3b1c6b7c485decc442c471b0d0d038816a6819",
+    "retrieval.json": "6b17867a8d16aab3c734d9d89d86ded482fded02fab4d26697ee5abb636dd725",
+    "agent_tasks.json": "12aa7d40b40c8b765908bd496b4d27769dbe1914eeac9a81b6b9e6de96df4621",
+    "permissions.json": "f98ab657b9e49b9d6585cd924f70c385c4a4113995262da31e261433c48dde1f"
+  },
+  "generator_sha256": "ec97af6f170486e145f9bc1abded2dfedf2c7e144337c987e164e12992cfabdd",
+  "rubric_sha256": "5f6df630671823ab013b39005323e90c7439d3634de64626c9b9d028e0d9ac92"
+}

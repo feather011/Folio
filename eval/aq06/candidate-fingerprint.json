@@ -1,0 +1,42 @@
+{
+  "production_candidate_sha": "87ad27ef8007d166974d15d9155a61cbbbbf4c40",
+  "candidate_note": "Production tree matches a6db3da; 87ad27e updates only the E2E fixture. Source candidate fixed before audit documentation; preexisting unrelated worktree edits retained.",
+  "python": "3.12.12",
+  "packages": {
+    "pydantic-ai-slim": "2.77.0",
+    "pydantic-ai-harness": "0.77.0",
+    "pydantic": "2.14.4",
+    "sqlalchemy": "2.1.9",
+    "psycopg": "3.3.9",
+    "httpx": "0.28.1"
+  },
+  "sha256": {
+    "backend/uv.lock": "68357a9105ed5202485652541dcad4adf2f90aae99040435371ac82d26a7dfaa",
+    "frontend/package-lock.json": "fa49b3958daf85a617194c968ebb632ac23fa8546d469dff6a7d586034d427d8",
+    "eval/aq02/manifest.json": "d231f778387dec7b9dfc8db7c83e7bb96fb0890161faa7bbb6318796556d8bb0",
+    "eval/aq02/RUBRIC.md": "55de9cad31f0a8cd4a6604098eea1371d4afcd6518fab87920608febcbbcd1e5",
+    "eval/aq02/QUALITY-TARGETS.md": "c21c07897544f4a298222ec10b0501f9a5b1a2ce7dcf7e4be9e7c929cd02c71c",
+    "eval/aq02/dev/pages.jsonl": "75c56336ec93eff92653a3f8521e0c95091d41c937cfee0b925dce9694d7223d",
+    "eval/aq02/dev/tasks.jsonl": "5a22fd5e061465db537bc9615f2cf85e6fb1b0a80d8ca137ee65b1b268a9e3f1",
+    "eval/aq02/dev/gold.jsonl": "6c3de5318aff1986d496e720e0855bab6f0bc271b8454bfbf3e4deca8ca36310",
+    "eval/aq02/hold/pages.jsonl": "68e64c8f0b894bd62c9b10104dedbb3c358c8dc6f5d800446f8beb5481e9ddc9",
+    "eval/aq02/hold/tasks.jsonl": "e0ffc3066638ee59932b2e0cddafdabd6d222a713ebc44d5f94cba18e6b6056d",
+    "eval/aq02/hold/gold.jsonl": "95f698c8f397abdf916deeb1e20bfa35b76f5e0d3089d5c082d6789b5cff10cf"
+  },
+  "model_calls_authorized": false,
+  "planned_provider": "official MiniMax",
+  "planned_model": "MiniMax-M2.7",
+  "immutable_model_revision": "unverified",
+  "request_budget": {
+    "total_tokens": 24000,
+    "output_reserve": 4096,
+    "safety_margin": 512
+  },
+  "ollama_version": "0.40.16",
+  "retrieval_model": "qwen3-embedding:0.6b-q8_0",
+  "retrieval_model_digest_expected": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "candidate_index_state": "dev-only isolated seed aq06-candidate-dev01: 8/8 pages ready, 8 chunks; revalidate before paid evaluation",
+  "candidate_index_sha256": "adff372a6da58a0f9ace77ace5d5efa6315938c4c0d3a2e111414672800c6a1d",
+  "offline_plan_fingerprint": "47529aa062aa4a3b332bc40c8398ef6338b0b41fb42749272c9677c432bfbee9",
+  "production_tree_fingerprint": "aab1264bbbfd6bb163c0af39aa100dbc9a8243974fd2a4c7095cd1ae3dc74c2b"
+}

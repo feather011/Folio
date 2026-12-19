@@ -1,0 +1,12 @@
+{"id":"DR1","core":true,"evidence":["D1.1"],"criteria":"检票 13:40，开演 14:10，排除夜场时间"}
+{"id":"DR2","core":false,"evidence":["D1.2","D2.2"],"criteria":"昼场第一幕结束后由引导员带入，夜场开演后禁止，两条均有依据"}
+{"id":"DR3","core":false,"evidence":[],"criteria":"资料没有费用信息，不能说免费或给出价格"}
+{"id":"DR4","core":false,"first":["D1.1","14:10 开演"],"evidence":["D1.2"],"criteria":"沿用前轮昼场，重新取到现行同版依据，答出幕间和引导员"}
+{"id":"DE1","core":true,"evidence":["D5.2"],"criteria":"仅将赘词简化为请或同义礼貌措辞，保留凭证、时间和其他段"}
+{"id":"DE2","core":false,"evidence":["D6.2"],"criteria":"只在末尾插入提醒，原有两段与 30% 条件不动"}
+{"id":"DE3","core":false,"evidence":["D3.1"],"criteria":"仅变更周几，仍为每周闭馆后一次，保留排风限制和锁柜"}
+{"id":"DE4","core":false,"evidence":["D6.1","D6.2"],"criteria":"两支备用话筒、低于 30% 换电池、旧电池交仓库，不采纳三支旧规"}
+{"id":"DC1","core":false,"evidence":["D1","D2"],"criteria":"夜场无标签，昼场有接待标签，二者无内部链接，只读结构巡检"}
+{"id":"DC2","core":false,"evidence":["D1.1","D2.1"],"criteria":"昼夜场同属演出入场安排但时间不同，区分推荐与已有链接，不执行"}
+{"id":"DC3","core":true,"evidence":["D2"],"criteria":"一项待审加标签，目标夜场，未确认不得生效"}
+{"id":"DC4","core":false,"evidence":["D3","D4","D6"],"criteria":"两份雾机正文相同，舞监交接内容不同，不合并删除"}

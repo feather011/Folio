@@ -1,0 +1,698 @@
+[
+  {
+    "id": "R01-1",
+    "split": "development",
+    "question": "冷藏货物温度超过多少度需要隔离？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "harbor-rule",
+        "block": "harbor-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "harbor-similar",
+        "block": "harbor-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R01-2",
+    "split": "development",
+    "question": "冷藏货物卸货之前应先做什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "harbor-procedure",
+        "block": "harbor-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R01-3",
+    "split": "development",
+    "question": "夜班主管和操作规范对异常货物处理有何不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "harbor-procedure",
+        "block": "harbor-procedure-body",
+        "grade": 2
+      },
+      {
+        "page": "harbor-alternative",
+        "block": "harbor-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R01-4",
+    "split": "development",
+    "question": "港口温度记录的检查频次是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "harbor-code",
+        "block": "harbor-code-table",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R02-1",
+    "split": "development",
+    "question": "花园夏季建议几点浇水？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "garden-rule",
+        "block": "garden-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "garden-similar",
+        "block": "garden-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R02-2",
+    "split": "development",
+    "question": "什么情况下无需给花园浇水？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "garden-procedure",
+        "block": "garden-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R02-3",
+    "split": "development",
+    "question": "志愿者建议和浇水规范有何冲突？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "garden-rule",
+        "block": "garden-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "garden-alternative",
+        "block": "garden-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R02-4",
+    "split": "development",
+    "question": "花园土壤检查频次是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "garden-code",
+        "block": "garden-code-table",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R03-1",
+    "split": "development",
+    "question": "纸质照片应放入什么袋中？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "archive-rule",
+        "block": "archive-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "archive-similar",
+        "block": "archive-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R03-2",
+    "split": "development",
+    "question": "整理照片前要记录哪些信息？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "archive-procedure",
+        "block": "archive-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R03-3",
+    "split": "development",
+    "question": "旧说明与照片保存规范有何不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "archive-rule",
+        "block": "archive-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "archive-alternative",
+        "block": "archive-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R03-4",
+    "split": "development",
+    "question": "档案保存的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R04-1",
+    "split": "development",
+    "question": "浅烘焙测试使用多少克水？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "coffee-rule",
+        "block": "coffee-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "coffee-similar",
+        "block": "coffee-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R04-2",
+    "split": "development",
+    "question": "手冲萃取变慢时先检查什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "coffee-procedure",
+        "block": "coffee-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R04-3",
+    "split": "development",
+    "question": "两组咖啡记录的粉水比例如何不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "coffee-rule",
+        "block": "coffee-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "coffee-alternative",
+        "block": "coffee-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R04-4",
+    "split": "development",
+    "question": "咖啡测试的水温是多少？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "coffee-code",
+        "block": "coffee-code-table",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R05-1",
+    "split": "holdout",
+    "question": "儿童绘本的借期是多久？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "library-rule",
+        "block": "library-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "library-similar",
+        "block": "library-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R05-2",
+    "split": "holdout",
+    "question": "图书逾期后什么时候能再次借阅？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "library-procedure",
+        "block": "library-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R05-3",
+    "split": "holdout",
+    "question": "现行规则和旧说明对借期有什么不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "library-rule",
+        "block": "library-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "library-alternative",
+        "block": "library-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R05-4",
+    "split": "holdout",
+    "question": "图书借阅的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R06-1",
+    "split": "holdout",
+    "question": "传感器多久记录一次浓度？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "sensor-rule",
+        "block": "sensor-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "sensor-similar",
+        "block": "sensor-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R06-2",
+    "split": "holdout",
+    "question": "什么情况下需要检查通风？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "sensor-procedure",
+        "block": "sensor-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R06-3",
+    "split": "holdout",
+    "question": "两份资料的通风阈值有什么差异？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "sensor-procedure",
+        "block": "sensor-procedure-body",
+        "grade": 2
+      },
+      {
+        "page": "sensor-alternative",
+        "block": "sensor-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R06-4",
+    "split": "holdout",
+    "question": "传感器校准周期是多久？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "sensor-code",
+        "block": "sensor-code-table",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R07-1",
+    "split": "holdout",
+    "question": "周末讲解每场限多少人？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "museum-rule",
+        "block": "museum-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "museum-similar",
+        "block": "museum-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R07-2",
+    "split": "holdout",
+    "question": "不能参加讲解时应如何处理预约？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "museum-procedure",
+        "block": "museum-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R07-3",
+    "split": "holdout",
+    "question": "展览新旧公告的名额有什么不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "museum-rule",
+        "block": "museum-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "museum-alternative",
+        "block": "museum-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R07-4",
+    "split": "holdout",
+    "question": "博物馆活动的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R08-1",
+    "split": "holdout",
+    "question": "骑行前应检查轮胎的什么问题？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "bicycle-rule",
+        "block": "bicycle-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "bicycle-similar",
+        "block": "bicycle-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R08-2",
+    "split": "holdout",
+    "question": "雨天骑行后应如何处理链条？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "bicycle-procedure",
+        "block": "bicycle-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R08-3",
+    "split": "holdout",
+    "question": "雨后维护建议和旧便条有什么冲突？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "bicycle-procedure",
+        "block": "bicycle-procedure-body",
+        "grade": 2
+      },
+      {
+        "page": "bicycle-alternative",
+        "block": "bicycle-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R08-4",
+    "split": "holdout",
+    "question": "自行车维护的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R09-1",
+    "split": "holdout",
+    "question": "会议结束后由谁确认责任人？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "meeting-rule",
+        "block": "meeting-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "meeting-similar",
+        "block": "meeting-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R09-2",
+    "split": "holdout",
+    "question": "未解决事项应如何记录？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "meeting-procedure",
+        "block": "meeting-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R09-3",
+    "split": "holdout",
+    "question": "两位主持人对待办记录的做法有什么区别？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "meeting-procedure",
+        "block": "meeting-procedure-body",
+        "grade": 2
+      },
+      {
+        "page": "meeting-alternative",
+        "block": "meeting-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R09-4",
+    "split": "holdout",
+    "question": "会议组织的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R10-1",
+    "split": "holdout",
+    "question": "离线备份应保留几份？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "backup-rule",
+        "block": "backup-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "backup-similar",
+        "block": "backup-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R10-2",
+    "split": "holdout",
+    "question": "备份如何验证可以恢复？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "backup-procedure",
+        "block": "backup-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R10-3",
+    "split": "holdout",
+    "question": "新旧备份策略的保留数量如何不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "backup-rule",
+        "block": "backup-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "backup-alternative",
+        "block": "backup-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R10-4",
+    "split": "holdout",
+    "question": "本地备份的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R11-1",
+    "split": "holdout",
+    "question": "绿茶应如何保存？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "tea-rule",
+        "block": "tea-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "tea-similar",
+        "block": "tea-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R11-2",
+    "split": "holdout",
+    "question": "取茶时如何避免茶叶受潮？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "tea-procedure",
+        "block": "tea-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R11-3",
+    "split": "holdout",
+    "question": "绿茶保存方案与旧记录有何冲突？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "tea-rule",
+        "block": "tea-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "tea-alternative",
+        "block": "tea-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R11-4",
+    "split": "holdout",
+    "question": "茶叶储存的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  },
+  {
+    "id": "R12-1",
+    "split": "holdout",
+    "question": "使用电钻前检查哪些安全项目？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "workshop-rule",
+        "block": "workshop-rule-body",
+        "grade": 2
+      },
+      {
+        "page": "workshop-similar",
+        "block": "workshop-similar-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R12-2",
+    "split": "holdout",
+    "question": "更换钻头前必须做什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "workshop-procedure",
+        "block": "workshop-procedure-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R12-3",
+    "split": "holdout",
+    "question": "新旧操作卡对更换钻头有什么不同？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "workshop-procedure",
+        "block": "workshop-procedure-body",
+        "grade": 2
+      },
+      {
+        "page": "workshop-alternative",
+        "block": "workshop-alternative-body",
+        "grade": 2
+      }
+    ]
+  },
+  {
+    "id": "R12-4",
+    "split": "holdout",
+    "question": "手工工作坊的年度预算是多少？",
+    "answerable": false,
+    "relevant": []
+  }
+]

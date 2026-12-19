@@ -1,0 +1,78 @@
+[
+  {
+    "id": "watering",
+    "title": "花床浇水安排",
+    "folder": "园艺",
+    "workspace": "alpha",
+    "blocks": [
+      {
+        "id": "watering-0",
+        "type": "paragraph",
+        "props": {},
+        "content": [
+          {
+            "type": "text",
+            "text": "春季花床每周二和周五早晨浇水。",
+            "styles": {}
+          }
+        ],
+        "children": []
+      },
+      {
+        "id": "watering-1",
+        "type": "paragraph",
+        "props": {},
+        "content": [
+          {
+            "type": "text",
+            "text": "雨后当天不额外浇水。",
+            "styles": {}
+          }
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "handover",
+    "title": "花园值班交接",
+    "folder": "园艺",
+    "workspace": "alpha",
+    "blocks": [
+      {
+        "id": "handover-0",
+        "type": "paragraph",
+        "props": {},
+        "content": [
+          {
+            "type": "text",
+            "text": "离开前检查水阀；发现漏水时记录并通知下一位值班者。",
+            "styles": {}
+          }
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "seedling",
+    "title": "幼苗照看",
+    "folder": "园艺",
+    "workspace": "alpha",
+    "blocks": [
+      {
+        "id": "seedling-0",
+        "type": "paragraph",
+        "props": {},
+        "content": [
+          {
+            "type": "text",
+            "text": "番茄幼苗长出两片真叶后，移入单独的育苗杯。",
+            "styles": {}
+          }
+        ],
+        "children": []
+      }
+    ]
+  }
+]

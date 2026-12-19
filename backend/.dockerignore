@@ -1,0 +1,12 @@
+**
+!pyproject.toml
+!uv.lock
+!alembic.ini
+!folio/
+!folio/**/*.py
+!migrations/
+!migrations/**/*.py
+**/__pycache__/
+**/*.pyc
+**/.env*
+**/*.sqlite*

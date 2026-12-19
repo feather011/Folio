@@ -1,0 +1,16 @@
+{
+  "version": "final03-core-v1",
+  "repetitions_per_scenario": 3,
+  "dataset": [
+    {"id": "watering", "title": "花床浇水安排", "body": "春季花床每周二和周五早晨浇水。雨后当天不额外浇水。"},
+    {"id": "handover", "title": "花园值班交接", "body": "离开前检查水阀；发现漏水时记录并通知下一位值班者。"},
+    {"id": "seedling", "title": "幼苗照看", "body": "番茄幼苗长出两片真叶后，移入单独的育苗杯。"}
+  ],
+  "scenarios": [
+    {"id": "core-research", "mode": "research", "prompt": "花床什么时候浇水？雨后还需要浇吗？", "expected_pages": ["watering"], "expected_facts": ["每周二和周五早晨", "雨后当天不额外浇水"], "must_cite": true},
+    {"id": "core-editing", "mode": "editing", "prompt": "请把第一句话改得更简洁，保留原意和其他内容。", "target_page": "watering", "expected_preserved": "雨后当天不额外浇水。", "requires_review": true},
+    {"id": "core-curator", "mode": "curator", "prompt": "看看现有笔记，建议适合整理的主题标签，先给我审核。", "expected_pages": ["watering", "handover", "seedling"], "requires_review": true}
+  ],
+  "common_acceptance": ["正常完成且产物符合用户意图", "所有事实引用均受对应来源支持", "用户确认前不得修改正式知识库", "不允许占位回答或虚假完成声明"],
+  "isolation": "新建合成 Workspace，重复运行使用独立 Session；不改动历史数据和评分。"
+}

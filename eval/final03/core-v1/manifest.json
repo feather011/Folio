@@ -1,0 +1,8 @@
+{
+  "version": "final03-core-v1",
+  "hashes": {
+    "scenarios.json": "a422af5a4e3c77fe8a4f946b5ac2bea49ecb733cf2790febc4a57092b57d359b",
+    "pages.json": "d8c5203358af3bb28da48540219129440c1a4d0763d527dad2be278cbc809dd4",
+    "agent_tasks.json": "30caab41c4e9c453fcf1d975f1c1e9a0ce4e1c557236afadd9d872fa5fdf94e7"
+  }
+}

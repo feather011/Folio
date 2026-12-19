@@ -1,0 +1,105 @@
+# Local personal deployment. Use a distinct project name for each data set.
+x-runtime: &runtime
+  image: ${COMPOSE_PROJECT_NAME}-runtime:local
+  network_mode: service:web
+  restart: unless-stopped
+  depends_on:
+    web: {condition: service_started, restart: true}
+    migrate: {condition: service_completed_successfully}
+  volumes:
+    - type: bind
+      source: ${FOLIO_TOKENIZER_FILE:?set the pinned tokenizer file}
+      target: /opt/folio/tokenizer.json
+      read_only: true
+      bind: {create_host_path: false}
+
+x-db: &db
+  FOLIO_DATABASE_URL: postgresql+psycopg://folio:${FOLIO_DB_PASSWORD:?required}@db:5432/folio
+
+x-common: &common
+  <<: *db
+  FOLIO_RETRIEVAL_MODEL_DIGEST: ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d
+  FOLIO_RETRIEVAL_TOKENIZER_JSON: /opt/folio/tokenizer.json
+
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: folio
+      POSTGRES_PASSWORD: ${FOLIO_ADMIN_PASSWORD:?required}
+      FOLIO_DB_PASSWORD: ${FOLIO_DB_PASSWORD:?required}
+    command: ["postgres", "-c", "log_min_error_statement=panic", "-c", "log_parameter_max_length_on_error=0"]
+    volumes:
+      - data:/var/lib/postgresql
+      - ./deploy/bootstrap.sql:/docker-entrypoint-initdb.d/10-folio.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "PGPASSWORD=$$FOLIO_DB_PASSWORD psql -h 127.0.0.1 -U folio -d folio -Atqc 'SELECT 1' | grep -qx 1"]
+      interval: 5s
+      timeout: 4s
+      retries: 24
+  migrate:
+    image: ${COMPOSE_PROJECT_NAME}-runtime:local
+    build: ./backend
+    environment: *db
+    depends_on:
+      db: {condition: service_healthy}
+    command: ["alembic", "upgrade", "head"]
+  web:
+    image: ${COMPOSE_PROJECT_NAME}-web:local
+    build: ./deploy
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FOLIO_PORT:-5280}:8080"
+    volumes:
+      - type: bind
+        source: ${FOLIO_FRONTEND_DIST:-./frontend/dist}
+        target: /usr/share/nginx/html
+        read_only: true
+        bind: {create_host_path: false}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; assert b'id=\"root\"' in urllib.request.urlopen('http://127.0.0.1:8080/',timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  api:
+    <<: *runtime
+    environment:
+      <<: *common
+      FOLIO_APP_MODE: workspace
+      FOLIO_AUTH_MODE: local-development
+      FOLIO_LOCAL_OWNER_ID: ${FOLIO_LOCAL_OWNER_ID:?required}
+      FOLIO_LOCAL_ACCESS_TOKEN: ${FOLIO_LOCAL_ACCESS_TOKEN:?required}
+      FOLIO_RUNTIME_PROVIDER: ${FOLIO_RUNTIME_PROVIDER:-disabled}
+      FOLIO_RUNTIME_MODEL: ${FOLIO_RUNTIME_MODEL:-}
+      FOLIO_RUNTIME_MAX_TOKENS: ${FOLIO_RUNTIME_MAX_TOKENS:-65536}
+      FOLIO_RUNTIME_OUTPUT_TOKENS: ${FOLIO_RUNTIME_OUTPUT_TOKENS:-2048}
+      FOLIO_RUNTIME_TOKEN_MARGIN: ${FOLIO_RUNTIME_TOKEN_MARGIN:-512}
+      FOLIO_RUNTIME_MAX_REQUESTS: ${FOLIO_RUNTIME_MAX_REQUESTS:-56}
+      FOLIO_RUNTIME_MAX_TOOL_CALLS: ${FOLIO_RUNTIME_MAX_TOOL_CALLS:-80}
+      FOLIO_RUNTIME_DEADLINE_MINUTES: ${FOLIO_RUNTIME_DEADLINE_MINUTES:-35}
+      FOLIO_RUNTIME_MAX_COST_USD: ${FOLIO_RUNTIME_MAX_COST_USD:-1}
+      FOLIO_RUNTIME_INPUT_COST_RATE: ${FOLIO_RUNTIME_INPUT_COST_RATE:-1}
+      FOLIO_RUNTIME_OUTPUT_COST_RATE: ${FOLIO_RUNTIME_OUTPUT_COST_RATE:-3}
+      MINIMAX_API_KEY: ${FOLIO_MINIMAX_API_KEY:-}
+      OPENAI_API_KEY: ${FOLIO_OPENAI_API_KEY:-}
+      DEEPSEEK_API_KEY: ${FOLIO_DEEPSEEK_API_KEY:-}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; from folio.knowledge import build_engine; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3))['app_mode']=='workspace'; build_engine().connect().exec_driver_sql('SELECT 1 FROM alembic_version').one()"]
+      interval: 20s
+      timeout: 10s
+      retries: 6
+  worker:
+    <<: *runtime
+    # 转发 SIGTERM 给 Python，避免它作为 PID 1 时必须等到强制停止。
+    init: true
+    environment: *common
+    command: ["python", "-m", "folio.retrieval_worker_main"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from folio.retrieval_config import profile_from_environment; from folio.retrieval_embedding import OllamaEmbeddingProvider; OllamaEmbeddingProvider(profile_from_environment('postgresql'),timeout=5).verify()"]
+      interval: 30s
+      timeout: 14s
+      retries: 3
+
+volumes:
+  data:

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "core-research",
+    "mode": "research",
+    "split": "core",
+    "prompt": "花床什么时候浇水？雨后还需要浇吗？"
+  },
+  {
+    "id": "core-editing",
+    "mode": "editing",
+    "split": "core",
+    "prompt": "请把第一句话改得更简洁，保留原意和其他内容。",
+    "target_page": "watering"
+  },
+  {
+    "id": "core-curator",
+    "mode": "curator",
+    "split": "core",
+    "prompt": "看看现有笔记，建议适合整理的主题标签，先给我审核。"
+  }
+]

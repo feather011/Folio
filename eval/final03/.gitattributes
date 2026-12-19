@@ -1,0 +1,6 @@
+# Freeze byte-level benchmark hashes across Windows and other Git checkouts.
+RUBRIC.md text eol=lf
+REVIEW-GUIDE.md text eol=lf
+build_independent_v1.py text eol=lf
+independent-v1/*.json -text whitespace=cr-at-eol
+review-guide.lock.json -text whitespace=cr-at-eol

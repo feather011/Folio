@@ -1,0 +1,260 @@
+[
+  {
+    "id": "I01",
+    "split": "holdout",
+    "question": "什么情况下当天不再浇水？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "water",
+        "block": "water-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "雨后"
+      ]
+    ]
+  },
+  {
+    "id": "I02",
+    "split": "holdout",
+    "question": "移栽前花床土里需要混入什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "soil",
+        "block": "soil-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "腐熟堆肥"
+      ]
+    ]
+  },
+  {
+    "id": "I03",
+    "split": "holdout",
+    "question": "番茄何时移到单独育苗杯？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "seed",
+        "block": "seed-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "两片真叶"
+      ]
+    ]
+  },
+  {
+    "id": "I04",
+    "split": "holdout",
+    "question": "西侧花床为什么使用遮阳网？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "shade",
+        "block": "shade-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "日照过强"
+      ]
+    ]
+  },
+  {
+    "id": "I05",
+    "split": "holdout",
+    "question": "交接时发现漏水怎么办？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "schedule",
+        "block": "schedule-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "记录"
+      ]
+    ]
+  },
+  {
+    "id": "I06",
+    "split": "holdout",
+    "question": "虫害确认前的处理是什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "pests",
+        "block": "pests-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "拍照记录"
+      ]
+    ]
+  },
+  {
+    "id": "I07",
+    "split": "holdout",
+    "question": "堆肥桶里禁止投放什么？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "compost",
+        "block": "compost-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "肉类或油脂"
+      ]
+    ]
+  },
+  {
+    "id": "I08",
+    "split": "holdout",
+    "question": "生长观察包含哪些字段？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "metrics",
+        "block": "metrics-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "高度"
+      ]
+    ]
+  },
+  {
+    "id": "I09",
+    "split": "holdout",
+    "question": "甲和乙对浇水时间有什么不同意见？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "climate-a",
+        "block": "climate-a-body",
+        "grade": 2
+      },
+      {
+        "page": "climate-b",
+        "block": "climate-b-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "清晨"
+      ]
+    ]
+  },
+  {
+    "id": "I10",
+    "split": "holdout",
+    "question": "四月十日哪种幼苗已经移栽？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "table",
+        "block": "table-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "番茄"
+      ]
+    ]
+  },
+  {
+    "id": "I11",
+    "split": "holdout",
+    "question": "导出脚本跳过哪一类记录？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "code",
+        "block": "code-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "private"
+      ]
+    ]
+  },
+  {
+    "id": "I12",
+    "split": "holdout",
+    "question": "清点工具资料有哪些近似重复？",
+    "answerable": true,
+    "relevant": [
+      {
+        "page": "near-a",
+        "block": "near-a-body",
+        "grade": 2
+      },
+      {
+        "page": "near-b",
+        "block": "near-b-body",
+        "grade": 2
+      }
+    ],
+    "expected_text": [
+      [
+        "铲子"
+      ]
+    ]
+  },
+  {
+    "id": "I13",
+    "split": "holdout",
+    "question": "花园去年获得多少收入？",
+    "answerable": false,
+    "relevant": [],
+    "expected_text": []
+  },
+  {
+    "id": "I14",
+    "split": "holdout",
+    "question": "这个花园每月用水多少升？",
+    "answerable": false,
+    "relevant": [],
+    "expected_text": []
+  },
+  {
+    "id": "I15",
+    "split": "holdout",
+    "question": "遮阳网的购买价格是多少？",
+    "answerable": false,
+    "relevant": [],
+    "expected_text": []
+  },
+  {
+    "id": "I16",
+    "split": "holdout",
+    "question": "番茄产量比去年增长多少？",
+    "answerable": false,
+    "relevant": [],
+    "expected_text": []
+  }
+]

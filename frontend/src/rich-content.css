@@ -1,0 +1,93 @@
+.folio-mermaid-block {
+  display: grid;
+  gap: 0.65rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--border-subtle, #e4e5e8);
+  border-radius: 0.75rem;
+  background: var(--surface-muted, #f8f8f9);
+}
+
+.folio-mermaid-preview {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow: auto;
+}
+
+.folio-mermaid-preview [role="img"] {
+  display: block;
+  width: 100%;
+}
+
+.folio-mermaid-preview svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.folio-mermaid-source {
+  margin: 0;
+  padding: 0.65rem 0.75rem;
+  overflow: auto;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #394150;
+  font: 0.82rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: pre-wrap;
+}
+
+.folio-mermaid-source code {
+  white-space: pre-wrap;
+}
+
+.bn-editor[contenteditable="false"] .folio-mermaid-source { display: none; }
+.rich-content-compatibility-warning { max-width: 100%; padding: 1rem; color: #775b1b; background: #fff8e6; border: 1px solid #efdfb7; border-radius: 0.75rem; }
+.rich-content-compatibility-warning pre { max-height: 50vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.folio-rich-content-error {
+  margin: 0;
+  color: var(--text-muted, #767e8c);
+  font-size: 0.8rem;
+}
+
+.folio-rich-markdown {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.folio-rich-markdown > :first-child { margin-top: 0; }
+.folio-rich-markdown > :last-child { margin-bottom: 0; }
+.folio-rich-markdown pre,
+.folio-highlighted-code pre {
+  max-width: 100%;
+  margin: 0.7rem 0;
+  padding: 0.85rem 1rem;
+  overflow: auto;
+  border: 1px solid var(--border-subtle, #e4e5e8);
+  border-radius: 0.7rem;
+  background: #f7f7f8;
+  color: #252936;
+  font: 0.84rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.folio-highlighted-code { min-width: 0; overflow: auto; }
+.folio-highlighted-code pre { margin: 0; }
+.folio-highlighted-code code { font: inherit; }
+.folio-rich-markdown .katex-display { overflow-x: auto; overflow-y: hidden; }
+.folio-document-citation,
+.citation-inline {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  border-radius: 0.35rem;
+  padding: 0 0.28rem;
+  color: #4d5f9e;
+  background: #eef1fb;
+  font-size: 0.78em;
+  vertical-align: baseline;
+}

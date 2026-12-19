@@ -1,0 +1,18 @@
+{
+  "version": "folio-final03-v1",
+  "generator": "build_dataset.py",
+  "counts": {
+    "pages": 63,
+    "retrieval": 48,
+    "agent_tasks": 24,
+    "permission_cases": 3
+  },
+  "hashes": {
+    "pages.json": "44d583c76a7e2977a2e4e0f5b9434bde3ea1896d93973cb780d37a16339852aa",
+    "retrieval.json": "7fb18980ec567d5dc466d7f5afd20134af8db1175c09055015bd474cdb3576ec",
+    "agent_tasks.json": "366e063444f1176cc9b2a3409134f6efa40a439302d836388f5ca2767df2c28b",
+    "permissions.json": "490cab7dda21199aeed3c5724f45de50f9944b8c09265cc6fb91215c97d42dd1",
+    "RUBRIC.md": "5f6df630671823ab013b39005323e90c7439d3634de64626c9b9d028e0d9ac92",
+    "build_dataset.py": "daf50bdcbb74343215812a961f1e78711a929003a08fb7422b296da5583fab23"
+  }
+}

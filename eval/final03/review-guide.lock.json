@@ -1,0 +1,8 @@
+{
+  "purpose": "Scoring guide and independent holdout freeze before final evaluation",
+  "sha256": {
+    "REVIEW-GUIDE.md": "e949c0e3525b7113b5e9f1bc4f573b916d9767c56b3ba2af7e0e621f989973c5",
+    "RUBRIC.md": "5f6df630671823ab013b39005323e90c7439d3634de64626c9b9d028e0d9ac92",
+    "independent-v1/manifest.json": "72d8e0714e414c1c1f4f8d9cd46bc5c944da48b1f82619666416b3306dd8c289"
+  }
+}
